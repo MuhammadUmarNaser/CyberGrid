@@ -1,0 +1,815 @@
+# CYBERGRID Synthetic Syslog Dataset (RFC 5737 test IP ranges)
+2026-12-18T08:00:41Z cg-sensor-01 vpn-gw[1200]: Accepted password for zara from 10.10.1.24 port 1194
+2026-12-18T08:01:00Z cg-sensor-01 sshd[1201]: Accepted password for zara from 10.10.2.35 port 22
+2026-12-18T08:02:03Z cg-sensor-01 web-auth[1202]: Accepted password for alice from 10.10.3.26 port 443
+2026-12-18T08:02:10Z cg-sensor-01 sshd[1203]: Session closed for user omar from 10.10.2.12
+2026-12-18T08:03:21Z cg-sensor-01 web-auth[1204]: Session closed for user hassan from 10.10.2.36
+2026-12-18T08:03:45Z cg-sensor-01 vpn-gw[1205]: Session closed for user zara from 10.10.1.27
+2026-12-18T08:04:06Z cg-sensor-01 sshd[1206]: Session closed for user bob from 10.10.1.14
+2026-12-18T08:05:17Z cg-sensor-01 sshd[1207]: Session opened for user bob from 10.10.1.32 port 22
+2026-12-18T08:05:27Z cg-sensor-01 vpn-gw[1208]: Accepted password for diana from 10.10.2.15 port 1194
+2026-12-18T08:05:56Z cg-sensor-01 web-auth[1209]: Accepted password for omar from 10.10.1.35 port 443
+2026-12-18T08:07:11Z cg-sensor-01 web-auth[1210]: Accepted password for iqra from 10.10.1.28 port 443
+2026-12-18T08:07:11Z cg-sensor-01 rdp-proxy[1211]: Accepted password for bob from 10.10.3.32 port 3389
+2026-12-18T08:07:37Z cg-sensor-01 vpn-gw[1212]: Session opened for user zara from 10.10.3.12 port 1194
+2026-12-18T08:07:37Z cg-sensor-01 sshd[1213]: Accepted password for ethan from 10.10.3.21 port 22
+2026-12-18T08:08:19Z cg-sensor-01 sshd[1214]: Accepted password for ethan from 10.10.1.31 port 22
+2026-12-18T08:08:43Z cg-sensor-01 rdp-proxy[1215]: Session opened for user diana from 10.10.2.34 port 3389
+2026-12-18T08:10:12Z cg-sensor-01 web-auth[1216]: Accepted password for fatima from 10.10.1.14 port 443
+2026-12-18T08:10:22Z cg-sensor-01 sshd[1217]: Accepted password for diana from 10.10.1.20 port 22
+2026-12-18T08:10:55Z cg-sensor-01 web-auth[1218]: Accepted password for hassan from 10.10.1.23 port 443
+2026-12-18T08:11:09Z cg-sensor-01 vpn-gw[1219]: Accepted password for ethan from 10.10.3.11 port 1194
+2026-12-18T08:11:36Z cg-sensor-01 sshd[1220]: Accepted password for fatima from 10.10.2.29 port 22
+2026-12-18T08:11:58Z cg-sensor-01 vpn-gw[1221]: Failed password for zara from 10.10.1.22 port 1194
+2026-12-18T08:12:16Z cg-sensor-01 vpn-gw[1222]: Accepted password for zara from 10.10.1.32 port 1194
+2026-12-18T08:13:07Z cg-sensor-01 ftp-auth[1223]: Accepted password for omar from 10.10.3.13 port 21
+2026-12-18T08:13:19Z cg-sensor-01 sshd[1224]: Accepted password for zara from 10.10.3.33 port 22
+2026-12-18T08:15:23Z cg-sensor-01 web-auth[1225]: Session opened for user alice from 10.10.1.11 port 443
+2026-12-18T08:15:34Z cg-sensor-01 sshd[1226]: Session closed for user hassan from 10.10.3.27
+2026-12-18T08:15:39Z cg-sensor-01 web-auth[1227]: Accepted password for hassan from 10.10.2.20 port 443
+2026-12-18T08:15:49Z cg-sensor-01 ftp-auth[1228]: Accepted password for diana from 10.10.2.38 port 21
+2026-12-18T08:16:02Z cg-sensor-01 web-auth[1229]: Accepted password for iqra from 10.10.3.11 port 443
+2026-12-18T08:16:45Z cg-sensor-01 web-auth[1230]: Accepted password for ethan from 10.10.1.28 port 443
+2026-12-18T08:17:03Z cg-sensor-01 rdp-proxy[1231]: Session closed for user ethan from 10.10.2.37
+2026-12-18T08:17:05Z cg-sensor-01 web-auth[1232]: Accepted password for omar from 10.10.2.14 port 443
+2026-12-18T08:18:41Z cg-sensor-01 ftp-auth[1233]: Accepted password for hassan from 10.10.3.30 port 21
+2026-12-18T08:18:47Z cg-sensor-01 sshd[1234]: Accepted password for zara from 10.10.3.25 port 22
+2026-12-18T08:19:34Z cg-sensor-01 web-auth[1235]: Accepted password for diana from 10.10.3.11 port 443
+2026-12-18T08:19:51Z cg-sensor-01 sshd[1236]: Accepted password for alice from 10.10.1.21 port 22
+2026-12-18T08:20:23Z cg-sensor-01 sshd[1237]: Accepted password for bob from 10.10.3.32 port 22
+2026-12-18T08:23:51Z cg-sensor-01 sshd[1238]: Accepted password for charlie from 10.10.1.38 port 22
+2026-12-18T08:24:49Z cg-sensor-01 rdp-proxy[1239]: Accepted password for alice from 10.10.2.29 port 3389
+2026-12-18T08:25:50Z cg-sensor-01 rdp-proxy[1240]: Accepted password for bob from 10.10.1.24 port 3389
+2026-12-18T08:26:06Z cg-sensor-01 ftp-auth[1241]: Accepted password for omar from 10.10.3.32 port 21
+2026-12-18T08:27:33Z cg-sensor-01 sshd[1242]: Failed password for ethan from 10.10.1.36 port 22
+2026-12-18T08:28:22Z cg-sensor-01 sshd[1243]: Accepted password for bob from 10.10.2.30 port 22
+2026-12-18T08:29:01Z cg-sensor-01 ftp-auth[1244]: Session opened for user hassan from 10.10.3.35 port 21
+2026-12-18T08:30:31Z cg-sensor-01 sshd[1245]: Accepted password for alice from 10.10.2.20 port 22
+2026-12-18T08:30:58Z cg-sensor-01 web-auth[1246]: Accepted password for iqra from 10.10.3.39 port 443
+2026-12-18T08:31:59Z cg-sensor-01 web-auth[1247]: Session opened for user iqra from 10.10.2.18 port 443
+2026-12-18T08:33:29Z cg-sensor-01 sshd[1248]: Accepted password for hassan from 10.10.2.36 port 22
+2026-12-18T08:36:18Z cg-sensor-01 web-auth[1249]: Accepted password for fatima from 10.10.3.26 port 443
+2026-12-18T08:36:29Z cg-sensor-01 rdp-proxy[1250]: Accepted password for omar from 10.10.2.34 port 3389
+2026-12-18T08:36:44Z cg-sensor-01 sshd[1251]: Accepted password for charlie from 10.10.2.29 port 22
+2026-12-18T08:37:01Z cg-sensor-01 web-auth[1252]: Session closed for user alice from 10.10.1.29
+2026-12-18T08:38:29Z cg-sensor-01 web-auth[1253]: Accepted password for omar from 10.10.2.28 port 443
+2026-12-18T08:38:29Z cg-sensor-01 sshd[1254]: Accepted password for diana from 10.10.3.19 port 22
+2026-12-18T08:40:17Z cg-sensor-01 vpn-gw[1255]: Accepted password for bob from 10.10.2.16 port 1194
+2026-12-18T08:40:28Z cg-sensor-01 web-auth[1256]: Accepted password for diana from 10.10.2.34 port 443
+2026-12-18T08:40:51Z cg-sensor-01 web-auth[1257]: Session opened for user alice from 10.10.1.16 port 443
+2026-12-18T08:41:29Z cg-sensor-01 web-auth[1258]: Session closed for user fatima from 10.10.1.27
+2026-12-18T08:41:46Z cg-sensor-01 sshd[1259]: Accepted password for fatima from 10.10.3.29 port 22
+2026-12-18T08:42:13Z cg-sensor-01 sshd[1260]: Session closed for user fatima from 10.10.3.36
+2026-12-18T08:42:29Z cg-sensor-01 vpn-gw[1261]: Accepted password for alice from 10.10.1.25 port 1194
+2026-12-18T08:42:50Z cg-sensor-01 sshd[1262]: Session closed for user bob from 10.10.3.30
+2026-12-18T08:43:35Z cg-sensor-01 sshd[1263]: Accepted password for iqra from 10.10.3.23 port 22
+2026-12-18T08:45:00Z cg-sensor-01 sshd[1264]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:45:06Z cg-sensor-01 sshd[1265]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:45:13Z cg-sensor-01 sshd[1266]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:45:18Z cg-sensor-01 sshd[1267]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:45:26Z cg-sensor-01 sshd[1268]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:45:30Z cg-sensor-01 sshd[1269]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:45:36Z cg-sensor-01 sshd[1270]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:45:44Z cg-sensor-01 sshd[1271]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:45:46Z cg-sensor-01 sshd[1272]: Failed password for hassan from 10.10.1.33 port 22
+2026-12-18T08:45:48Z cg-sensor-01 sshd[1273]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:45:54Z cg-sensor-01 sshd[1274]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:46:01Z cg-sensor-01 rdp-proxy[1275]: Accepted password for omar from 10.10.2.14 port 3389
+2026-12-18T08:46:01Z cg-sensor-01 sshd[1276]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:46:03Z cg-sensor-01 sshd[1277]: Accepted password for fatima from 10.10.1.11 port 22
+2026-12-18T08:46:08Z cg-sensor-01 sshd[1278]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:46:12Z cg-sensor-01 sshd[1279]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:46:18Z cg-sensor-01 sshd[1280]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:46:26Z cg-sensor-01 sshd[1281]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:46:32Z cg-sensor-01 sshd[1282]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:46:38Z cg-sensor-01 sshd[1283]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:46:42Z cg-sensor-01 sshd[1284]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:46:50Z cg-sensor-01 sshd[1285]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:46:54Z cg-sensor-01 sshd[1286]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:47:01Z cg-sensor-01 sshd[1287]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:47:08Z cg-sensor-01 sshd[1288]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:47:13Z cg-sensor-01 sshd[1289]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:47:20Z cg-sensor-01 sshd[1290]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:47:24Z cg-sensor-01 sshd[1291]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:47:32Z cg-sensor-01 sshd[1292]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:47:38Z cg-sensor-01 sshd[1293]: Failed password for root from 203.0.113.45 port 22
+2026-12-18T08:47:44Z cg-sensor-01 sshd[1294]: Failed password for admin from 203.0.113.45 port 22
+2026-12-18T08:47:53Z cg-sensor-01 sshd[1295]: Accepted password for admin from 203.0.113.45 port 22
+2026-12-18T08:48:07Z cg-sensor-01 web-auth[1296]: Session closed for user fatima from 10.10.3.16
+2026-12-18T08:48:35Z cg-sensor-01 sshd[1297]: Accepted password for iqra from 10.10.1.33 port 22
+2026-12-18T08:49:14Z cg-sensor-01 vpn-gw[1298]: Accepted password for omar from 10.10.1.16 port 1194
+2026-12-18T08:50:45Z cg-sensor-01 rdp-proxy[1299]: Accepted password for omar from 10.10.3.38 port 3389
+2026-12-18T08:51:40Z cg-sensor-01 web-auth[1300]: Accepted password for omar from 10.10.2.31 port 443
+2026-12-18T08:54:03Z cg-sensor-01 vpn-gw[1301]: Accepted password for charlie from 10.10.1.26 port 1194
+2026-12-18T08:56:20Z cg-sensor-01 rdp-proxy[1302]: Accepted password for iqra from 10.10.1.33 port 3389
+2026-12-18T08:57:27Z cg-sensor-01 rdp-proxy[1303]: Accepted password for fatima from 10.10.2.37 port 3389
+2026-12-18T08:58:32Z cg-sensor-01 web-auth[1304]: Accepted password for diana from 10.10.3.16 port 443
+2026-12-18T08:58:37Z cg-sensor-01 sshd[1305]: Accepted password for diana from 10.10.3.18 port 22
+2026-12-18T08:59:30Z cg-sensor-01 sshd[1306]: Accepted password for hassan from 10.10.1.25 port 22
+2026-12-18T08:59:50Z cg-sensor-01 web-auth[1307]: Session closed for user alice from 10.10.3.24
+2026-12-18T09:00:19Z cg-sensor-01 web-auth[1308]: Accepted password for iqra from 10.10.3.25 port 443
+2026-12-18T09:00:59Z cg-sensor-01 web-auth[1309]: Session closed for user ethan from 10.10.1.10
+2026-12-18T09:01:58Z cg-sensor-01 vpn-gw[1310]: Accepted password for ethan from 10.10.1.23 port 1194
+2026-12-18T09:02:30Z cg-sensor-01 web-auth[1311]: Accepted password for omar from 10.10.1.10 port 443
+2026-12-18T09:02:42Z cg-sensor-01 web-auth[1312]: Accepted password for omar from 10.10.1.36 port 443
+2026-12-18T09:02:44Z cg-sensor-01 rdp-proxy[1313]: Accepted password for bob from 10.10.1.28 port 3389
+2026-12-18T09:02:51Z cg-sensor-01 sshd[1314]: Session closed for user bob from 10.10.1.38
+2026-12-18T09:03:08Z cg-sensor-01 sshd[1315]: Failed password for bob from 10.10.1.34 port 22
+2026-12-18T09:03:27Z cg-sensor-01 vpn-gw[1316]: Accepted password for omar from 10.10.2.16 port 1194
+2026-12-18T09:04:20Z cg-sensor-01 sshd[1317]: Session opened for user bob from 10.10.1.39 port 22
+2026-12-18T09:04:36Z cg-sensor-01 vpn-gw[1318]: Accepted password for charlie from 10.10.2.35 port 1194
+2026-12-18T09:04:39Z cg-sensor-01 sshd[1319]: Accepted password for alice from 10.10.2.29 port 22
+2026-12-18T09:04:50Z cg-sensor-01 web-auth[1320]: Accepted password for diana from 10.10.3.38 port 443
+2026-12-18T09:05:42Z cg-sensor-01 sshd[1321]: Session closed for user iqra from 10.10.1.15
+2026-12-18T09:05:55Z cg-sensor-01 vpn-gw[1322]: Accepted password for zara from 10.10.2.17 port 1194
+2026-12-18T09:06:13Z cg-sensor-01 web-auth[1323]: Accepted password for iqra from 10.10.3.15 port 443
+2026-12-18T09:07:50Z cg-sensor-01 vpn-gw[1324]: Accepted password for alice from 10.10.3.18 port 1194
+2026-12-18T09:07:56Z cg-sensor-01 sshd[1325]: Session closed for user charlie from 10.10.3.24
+2026-12-18T09:07:57Z cg-sensor-01 vpn-gw[1326]: Accepted password for iqra from 10.10.1.27 port 1194
+2026-12-18T09:08:29Z cg-sensor-01 web-auth[1327]: Accepted password for omar from 10.10.1.29 port 443
+2026-12-18T09:08:30Z cg-sensor-01 sshd[1328]: Accepted password for diana from 10.10.2.18 port 22
+2026-12-18T09:08:34Z cg-sensor-01 sshd[1329]: Accepted password for omar from 10.10.3.20 port 22
+2026-12-18T09:09:02Z cg-sensor-01 sshd[1330]: Session opened for user omar from 10.10.3.21 port 22
+2026-12-18T09:09:33Z cg-sensor-01 vpn-gw[1331]: Accepted password for bob from 10.10.3.35 port 1194
+2026-12-18T09:09:36Z cg-sensor-01 sshd[1332]: Accepted password for ethan from 10.10.3.12 port 22
+2026-12-18T09:11:13Z cg-sensor-01 vpn-gw[1333]: Accepted password for zara from 10.10.1.12 port 1194
+2026-12-18T09:13:18Z cg-sensor-01 ftp-auth[1334]: Accepted password for fatima from 10.10.2.15 port 21
+2026-12-18T09:14:00Z cg-sensor-01 ftp-auth[1335]: Accepted password for alice from 10.10.2.33 port 21
+2026-12-18T09:14:18Z cg-sensor-01 web-auth[1336]: Accepted password for omar from 10.10.3.27 port 443
+2026-12-18T09:14:39Z cg-sensor-01 ftp-auth[1337]: Failed password for bob from 10.10.3.25 port 21
+2026-12-18T09:15:21Z cg-sensor-01 sshd[1338]: Accepted password for omar from 10.10.2.20 port 22
+2026-12-18T09:15:26Z cg-sensor-01 sshd[1339]: Accepted password for omar from 10.10.3.15 port 22
+2026-12-18T09:16:06Z cg-sensor-01 web-auth[1340]: Session closed for user omar from 10.10.2.33
+2026-12-18T09:16:07Z cg-sensor-01 sshd[1341]: Session closed for user zara from 10.10.1.12
+2026-12-18T09:16:10Z cg-sensor-01 sshd[1342]: Accepted password for alice from 10.10.2.24 port 22
+2026-12-18T09:16:15Z cg-sensor-01 web-auth[1343]: Accepted password for alice from 10.10.1.39 port 443
+2026-12-18T09:16:19Z cg-sensor-01 ftp-auth[1344]: Session closed for user ethan from 10.10.2.15
+2026-12-18T09:17:07Z cg-sensor-01 vpn-gw[1345]: Accepted password for ethan from 10.10.1.27 port 1194
+2026-12-18T09:17:10Z cg-sensor-01 web-auth[1346]: Accepted password for iqra from 10.10.3.15 port 443
+2026-12-18T09:18:29Z cg-sensor-01 vpn-gw[1347]: Accepted password for fatima from 10.10.2.16 port 1194
+2026-12-18T09:19:03Z cg-sensor-01 web-auth[1348]: Session closed for user omar from 10.10.1.22
+2026-12-18T09:19:24Z cg-sensor-01 web-auth[1349]: Accepted password for hassan from 10.10.3.23 port 443
+2026-12-18T09:21:00Z cg-sensor-01 web-auth[1350]: Accepted password for alice from 10.10.1.28 port 443
+2026-12-18T09:21:25Z cg-sensor-01 web-auth[1351]: Session closed for user alice from 10.10.1.17
+2026-12-18T09:22:46Z cg-sensor-01 web-auth[1352]: Accepted password for omar from 10.10.3.16 port 443
+2026-12-18T09:22:49Z cg-sensor-01 ftp-auth[1353]: Accepted password for omar from 10.10.1.34 port 21
+2026-12-18T09:23:07Z cg-sensor-01 web-auth[1354]: Accepted password for ethan from 10.10.3.38 port 443
+2026-12-18T09:23:10Z cg-sensor-01 vpn-gw[1355]: Accepted password for bob from 10.10.1.11 port 1194
+2026-12-18T09:23:37Z cg-sensor-01 sshd[1356]: Session closed for user zara from 10.10.2.10
+2026-12-18T09:25:20Z cg-sensor-01 web-auth[1357]: Accepted password for ethan from 10.10.2.39 port 443
+2026-12-18T09:25:21Z cg-sensor-01 web-auth[1358]: Accepted password for iqra from 10.10.2.15 port 443
+2026-12-18T09:26:29Z cg-sensor-01 web-auth[1359]: Accepted password for omar from 10.10.1.13 port 443
+2026-12-18T09:26:45Z cg-sensor-01 sshd[1360]: Session closed for user charlie from 10.10.3.33
+2026-12-18T09:27:38Z cg-sensor-01 web-auth[1361]: Session closed for user zara from 10.10.2.16
+2026-12-18T09:28:29Z cg-sensor-01 sshd[1362]: Session closed for user zara from 10.10.1.17
+2026-12-18T09:29:14Z cg-sensor-01 sshd[1363]: Accepted password for alice from 10.10.1.31 port 22
+2026-12-18T09:30:29Z cg-sensor-01 sshd[1364]: Session closed for user alice from 10.10.1.21
+2026-12-18T09:31:23Z cg-sensor-01 web-auth[1365]: Session closed for user fatima from 10.10.1.31
+2026-12-18T09:31:43Z cg-sensor-01 web-auth[1366]: Accepted password for iqra from 10.10.3.25 port 443
+2026-12-18T09:32:11Z cg-sensor-01 sshd[1367]: Accepted password for iqra from 10.10.3.25 port 22
+2026-12-18T09:33:42Z cg-sensor-01 web-auth[1368]: Session closed for user charlie from 10.10.3.25
+2026-12-18T09:35:17Z cg-sensor-01 web-auth[1369]: Accepted password for omar from 10.10.3.26 port 443
+2026-12-18T09:36:22Z cg-sensor-01 rdp-proxy[1370]: Session closed for user iqra from 10.10.2.19
+2026-12-18T09:38:12Z cg-sensor-01 web-auth[1371]: Session closed for user omar from 10.10.1.10
+2026-12-18T09:39:47Z cg-sensor-01 vpn-gw[1372]: Accepted password for zara from 10.10.3.17 port 1194
+2026-12-18T09:41:22Z cg-sensor-01 web-auth[1373]: Accepted password for fatima from 10.10.1.22 port 443
+2026-12-18T09:41:57Z cg-sensor-01 sshd[1374]: Session closed for user fatima from 10.10.1.17
+2026-12-18T09:42:10Z cg-sensor-01 sshd[1375]: Session closed for user hassan from 10.10.2.21
+2026-12-18T09:43:29Z cg-sensor-01 web-auth[1376]: Accepted password for omar from 10.10.1.16 port 443
+2026-12-18T09:43:34Z cg-sensor-01 sshd[1377]: Accepted password for iqra from 10.10.1.18 port 22
+2026-12-18T09:44:51Z cg-sensor-01 vpn-gw[1378]: Accepted password for hassan from 10.10.3.17 port 1194
+2026-12-18T09:45:12Z cg-sensor-01 ftp-auth[1379]: Accepted password for zara from 10.10.1.31 port 21
+2026-12-18T09:45:23Z cg-sensor-01 sshd[1380]: Session closed for user fatima from 10.10.2.32
+2026-12-18T09:46:25Z cg-sensor-01 web-auth[1381]: Accepted password for charlie from 10.10.3.30 port 443
+2026-12-18T09:46:29Z cg-sensor-01 sshd[1382]: Session closed for user hassan from 10.10.3.37
+2026-12-18T09:47:30Z cg-sensor-01 sshd[1383]: Accepted password for fatima from 10.10.1.33 port 22
+2026-12-18T09:48:06Z cg-sensor-01 sshd[1384]: Accepted password for iqra from 10.10.2.15 port 22
+2026-12-18T09:49:37Z cg-sensor-01 rdp-proxy[1385]: Accepted password for zara from 10.10.1.31 port 3389
+2026-12-18T09:50:02Z cg-sensor-01 web-auth[1386]: Accepted password for omar from 10.10.1.12 port 443
+2026-12-18T09:50:09Z cg-sensor-01 sshd[1387]: Accepted password for bob from 10.10.1.16 port 22
+2026-12-18T09:51:05Z cg-sensor-01 sshd[1388]: Accepted password for zara from 10.10.2.30 port 22
+2026-12-18T09:51:12Z cg-sensor-01 rdp-proxy[1389]: Session closed for user charlie from 10.10.1.28
+2026-12-18T09:51:47Z cg-sensor-01 web-auth[1390]: Accepted password for fatima from 10.10.2.36 port 443
+2026-12-18T09:51:49Z cg-sensor-01 sshd[1391]: Accepted password for alice from 10.10.2.39 port 22
+2026-12-18T09:51:53Z cg-sensor-01 sshd[1392]: Accepted password for omar from 10.10.3.32 port 22
+2026-12-18T09:51:58Z cg-sensor-01 sshd[1393]: Accepted password for iqra from 10.10.1.19 port 22
+2026-12-18T09:52:35Z cg-sensor-01 ftp-auth[1394]: Accepted password for bob from 10.10.3.12 port 21
+2026-12-18T09:53:58Z cg-sensor-01 vpn-gw[1395]: Session closed for user omar from 10.10.2.39
+2026-12-18T09:54:16Z cg-sensor-01 sshd[1396]: Accepted password for omar from 10.10.1.21 port 22
+2026-12-18T09:54:32Z cg-sensor-01 web-auth[1397]: Accepted password for omar from 10.10.1.10 port 443
+2026-12-18T09:55:00Z cg-sensor-01 web-auth[1398]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:55:04Z cg-sensor-01 web-auth[1399]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:55:10Z cg-sensor-01 web-auth[1400]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:55:12Z cg-sensor-01 web-auth[1401]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:55:17Z cg-sensor-01 web-auth[1402]: Failed password for invalid user oracle from 198.51.100.77 port 443
+2026-12-18T09:55:22Z cg-sensor-01 web-auth[1403]: Failed password for invalid user oracle from 198.51.100.77 port 443
+2026-12-18T09:55:24Z cg-sensor-01 web-auth[1404]: Failed password for invalid user oracle from 198.51.100.77 port 443
+2026-12-18T09:55:30Z cg-sensor-01 web-auth[1405]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:55:33Z cg-sensor-01 web-auth[1406]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:55:36Z cg-sensor-01 web-auth[1407]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:55:42Z cg-sensor-01 web-auth[1408]: Failed password for invalid user oracle from 198.51.100.77 port 443
+2026-12-18T09:55:46Z cg-sensor-01 web-auth[1409]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:55:49Z cg-sensor-01 web-auth[1410]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:55:52Z cg-sensor-01 web-auth[1411]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:55:56Z cg-sensor-01 web-auth[1412]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:56:00Z cg-sensor-01 web-auth[1413]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:56:05Z cg-sensor-01 web-auth[1414]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:56:10Z cg-sensor-01 web-auth[1415]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:56:12Z cg-sensor-01 web-auth[1416]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:56:18Z cg-sensor-01 web-auth[1417]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:56:22Z cg-sensor-01 web-auth[1418]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:56:25Z cg-sensor-01 web-auth[1419]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:56:28Z cg-sensor-01 web-auth[1420]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:56:32Z cg-sensor-01 web-auth[1421]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:56:37Z cg-sensor-01 web-auth[1422]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:56:42Z cg-sensor-01 web-auth[1423]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:56:45Z cg-sensor-01 web-auth[1424]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:56:48Z cg-sensor-01 web-auth[1425]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:56:52Z cg-sensor-01 web-auth[1426]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:56:57Z cg-sensor-01 web-auth[1427]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:57:00Z cg-sensor-01 web-auth[1428]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:57:06Z cg-sensor-01 web-auth[1429]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:57:10Z cg-sensor-01 web-auth[1430]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:57:12Z cg-sensor-01 web-auth[1431]: Failed password for admin from 198.51.100.77 port 443
+2026-12-18T09:57:18Z cg-sensor-01 web-auth[1432]: Failed password for svc_backup from 198.51.100.77 port 443
+2026-12-18T09:57:20Z cg-sensor-01 web-auth[1433]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:57:25Z cg-sensor-01 web-auth[1434]: Failed password for invalid user oracle from 198.51.100.77 port 443
+2026-12-18T09:57:29Z cg-sensor-01 sshd[1435]: Session closed for user alice from 10.10.3.37
+2026-12-18T09:57:29Z cg-sensor-01 web-auth[1436]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:57:34Z cg-sensor-01 web-auth[1437]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:57:37Z cg-sensor-01 web-auth[1438]: Failed password for invalid user postgres from 198.51.100.77 port 443
+2026-12-18T09:57:42Z cg-sensor-01 web-auth[1439]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:57:44Z cg-sensor-01 web-auth[1440]: Failed password for deploy from 198.51.100.77 port 443
+2026-12-18T09:58:06Z cg-sensor-01 web-auth[1441]: Accepted password for diana from 10.10.3.21 port 443
+2026-12-18T09:58:07Z cg-sensor-01 sshd[1442]: Session closed for user charlie from 10.10.2.28
+2026-12-18T09:58:40Z cg-sensor-01 ftp-auth[1443]: Session closed for user diana from 10.10.2.38
+2026-12-18T09:59:47Z cg-sensor-01 web-auth[1444]: Accepted password for fatima from 10.10.2.13 port 443
+2026-12-18T10:00:32Z cg-sensor-01 vpn-gw[1445]: Session closed for user omar from 10.10.3.19
+2026-12-18T10:00:49Z cg-sensor-01 web-auth[1446]: Accepted password for diana from 10.10.3.20 port 443
+2026-12-18T10:00:50Z cg-sensor-01 sshd[1447]: Accepted password for omar from 10.10.3.34 port 22
+2026-12-18T10:00:57Z cg-sensor-01 sshd[1448]: Accepted password for charlie from 10.10.3.33 port 22
+2026-12-18T10:01:28Z cg-sensor-01 sshd[1449]: Accepted password for zara from 10.10.2.25 port 22
+2026-12-18T10:01:50Z cg-sensor-01 web-auth[1450]: Accepted password for zara from 10.10.2.23 port 443
+2026-12-18T10:01:58Z cg-sensor-01 rdp-proxy[1451]: Accepted password for hassan from 10.10.2.32 port 3389
+2026-12-18T10:02:54Z cg-sensor-01 web-auth[1452]: Session opened for user bob from 10.10.2.33 port 443
+2026-12-18T10:03:03Z cg-sensor-01 ftp-auth[1453]: Accepted password for bob from 10.10.3.17 port 21
+2026-12-18T10:03:57Z cg-sensor-01 web-auth[1454]: Accepted password for ethan from 10.10.3.30 port 443
+2026-12-18T10:03:57Z cg-sensor-01 web-auth[1455]: Accepted password for fatima from 10.10.1.22 port 443
+2026-12-18T10:04:55Z cg-sensor-01 web-auth[1456]: Accepted password for diana from 10.10.2.29 port 443
+2026-12-18T10:05:08Z cg-sensor-01 web-auth[1457]: Session closed for user iqra from 10.10.1.33
+2026-12-18T10:06:28Z cg-sensor-01 web-auth[1458]: Accepted password for fatima from 10.10.1.10 port 443
+2026-12-18T10:06:48Z cg-sensor-01 web-auth[1459]: Accepted password for zara from 10.10.1.17 port 443
+2026-12-18T10:09:11Z cg-sensor-01 sshd[1460]: Accepted password for bob from 10.10.3.13 port 22
+2026-12-18T10:10:20Z cg-sensor-01 ftp-auth[1461]: Accepted password for fatima from 10.10.1.23 port 21
+2026-12-18T10:10:29Z cg-sensor-01 vpn-gw[1462]: Accepted password for zara from 10.10.2.17 port 1194
+2026-12-18T10:10:33Z cg-sensor-01 ftp-auth[1463]: Accepted password for ethan from 10.10.3.36 port 21
+2026-12-18T10:11:03Z cg-sensor-01 web-auth[1464]: Accepted password for alice from 10.10.2.23 port 443
+2026-12-18T10:11:50Z cg-sensor-01 sshd[1465]: Accepted password for iqra from 10.10.1.18 port 22
+2026-12-18T10:12:29Z cg-sensor-01 web-auth[1466]: Accepted password for hassan from 10.10.2.25 port 443
+2026-12-18T10:12:51Z cg-sensor-01 web-auth[1467]: Accepted password for alice from 10.10.1.12 port 443
+2026-12-18T10:12:54Z cg-sensor-01 web-auth[1468]: Accepted password for iqra from 10.10.3.23 port 443
+2026-12-18T10:13:47Z cg-sensor-01 sshd[1469]: Session closed for user omar from 10.10.3.11
+2026-12-18T10:15:18Z cg-sensor-01 vpn-gw[1470]: Accepted password for hassan from 10.10.2.37 port 1194
+2026-12-18T10:16:55Z cg-sensor-01 web-auth[1471]: Accepted password for iqra from 10.10.3.38 port 443
+2026-12-18T10:17:03Z cg-sensor-01 vpn-gw[1472]: Accepted password for iqra from 10.10.2.16 port 1194
+2026-12-18T10:19:51Z cg-sensor-01 sshd[1473]: Accepted password for omar from 10.10.3.28 port 22
+2026-12-18T10:20:10Z cg-sensor-01 sshd[1474]: Accepted password for omar from 10.10.3.38 port 22
+2026-12-18T10:20:52Z cg-sensor-01 sshd[1475]: Accepted password for bob from 10.10.3.16 port 22
+2026-12-18T10:21:50Z cg-sensor-01 web-auth[1476]: Accepted password for fatima from 10.10.2.11 port 443
+2026-12-18T10:21:52Z cg-sensor-01 web-auth[1477]: Accepted password for alice from 10.10.3.14 port 443
+2026-12-18T10:21:55Z cg-sensor-01 vpn-gw[1478]: Accepted password for alice from 10.10.3.20 port 1194
+2026-12-18T10:22:07Z cg-sensor-01 sshd[1479]: Accepted password for fatima from 10.10.2.24 port 22
+2026-12-18T10:22:48Z cg-sensor-01 sshd[1480]: Accepted password for bob from 10.10.3.18 port 22
+2026-12-18T10:23:45Z cg-sensor-01 vpn-gw[1481]: Accepted password for fatima from 10.10.1.19 port 1194
+2026-12-18T10:24:19Z cg-sensor-01 vpn-gw[1482]: Session closed for user bob from 10.10.3.14
+2026-12-18T10:24:26Z cg-sensor-01 sshd[1483]: Accepted password for alice from 10.10.2.36 port 22
+2026-12-18T10:24:40Z cg-sensor-01 vpn-gw[1484]: Accepted password for zara from 10.10.2.26 port 1194
+2026-12-18T10:24:52Z cg-sensor-01 web-auth[1485]: Accepted password for hassan from 10.10.3.11 port 443
+2026-12-18T10:24:59Z cg-sensor-01 web-auth[1486]: Accepted password for bob from 10.10.2.38 port 443
+2026-12-18T10:26:04Z cg-sensor-01 sshd[1487]: Session closed for user diana from 10.10.1.39
+2026-12-18T10:26:52Z cg-sensor-01 web-auth[1488]: Accepted password for fatima from 10.10.3.26 port 443
+2026-12-18T10:27:48Z cg-sensor-01 sshd[1489]: Session opened for user charlie from 10.10.2.29 port 22
+2026-12-18T10:27:55Z cg-sensor-01 vpn-gw[1490]: Accepted password for alice from 10.10.1.16 port 1194
+2026-12-18T10:27:57Z cg-sensor-01 web-auth[1491]: Accepted password for iqra from 10.10.1.18 port 443
+2026-12-18T10:29:39Z cg-sensor-01 sshd[1492]: Accepted password for alice from 10.10.2.20 port 22
+2026-12-18T10:30:31Z cg-sensor-01 sshd[1493]: Accepted password for alice from 10.10.3.16 port 22
+2026-12-18T10:30:35Z cg-sensor-01 ftp-auth[1494]: Accepted password for hassan from 10.10.2.15 port 21
+2026-12-18T10:31:45Z cg-sensor-01 sshd[1495]: Accepted password for ethan from 10.10.3.32 port 22
+2026-12-18T10:31:46Z cg-sensor-01 web-auth[1496]: Accepted password for diana from 10.10.3.17 port 443
+2026-12-18T10:32:35Z cg-sensor-01 web-auth[1497]: Accepted password for alice from 10.10.1.34 port 443
+2026-12-18T10:32:52Z cg-sensor-01 vpn-gw[1498]: Accepted password for alice from 10.10.1.11 port 1194
+2026-12-18T10:33:48Z cg-sensor-01 web-auth[1499]: Session closed for user alice from 10.10.1.29
+2026-12-18T10:34:24Z cg-sensor-01 sshd[1500]: Accepted password for omar from 10.10.1.25 port 22
+2026-12-18T10:35:41Z cg-sensor-01 web-auth[1501]: Session closed for user fatima from 10.10.1.15
+2026-12-18T10:35:42Z cg-sensor-01 sshd[1502]: Accepted password for diana from 10.10.1.13 port 22
+2026-12-18T10:36:24Z cg-sensor-01 vpn-gw[1503]: Session closed for user zara from 10.10.3.34
+2026-12-18T10:36:36Z cg-sensor-01 web-auth[1504]: Accepted password for fatima from 10.10.2.22 port 443
+2026-12-18T10:36:50Z cg-sensor-01 web-auth[1505]: Session closed for user fatima from 10.10.1.10
+2026-12-18T10:37:16Z cg-sensor-01 sshd[1506]: Accepted password for bob from 10.10.1.38 port 22
+2026-12-18T10:38:03Z cg-sensor-01 sshd[1507]: Accepted password for diana from 10.10.1.22 port 22
+2026-12-18T10:38:13Z cg-sensor-01 web-auth[1508]: Accepted password for zara from 10.10.3.33 port 443
+2026-12-18T10:38:55Z cg-sensor-01 sshd[1509]: Accepted password for zara from 10.10.2.16 port 22
+2026-12-18T10:38:56Z cg-sensor-01 sshd[1510]: Accepted password for zara from 10.10.1.11 port 22
+2026-12-18T10:39:17Z cg-sensor-01 web-auth[1511]: Accepted password for hassan from 10.10.1.18 port 443
+2026-12-18T10:39:22Z cg-sensor-01 vpn-gw[1512]: Accepted password for hassan from 10.10.3.35 port 1194
+2026-12-18T10:41:02Z cg-sensor-01 vpn-gw[1513]: Accepted password for hassan from 10.10.3.35 port 1194
+2026-12-18T10:42:02Z cg-sensor-01 web-auth[1514]: Accepted password for fatima from 10.10.1.34 port 443
+2026-12-18T10:42:06Z cg-sensor-01 web-auth[1515]: Accepted password for bob from 10.10.3.22 port 443
+2026-12-18T10:42:14Z cg-sensor-01 web-auth[1516]: Accepted password for ethan from 10.10.3.18 port 443
+2026-12-18T10:45:10Z cg-sensor-01 web-auth[1517]: Accepted password for iqra from 10.10.2.36 port 443
+2026-12-18T10:46:02Z cg-sensor-01 sshd[1518]: Accepted password for zara from 10.10.1.22 port 22
+2026-12-18T10:46:44Z cg-sensor-01 vpn-gw[1519]: Session closed for user ethan from 10.10.3.39
+2026-12-18T10:48:42Z cg-sensor-01 web-auth[1520]: Accepted password for alice from 10.10.2.13 port 443
+2026-12-18T10:49:32Z cg-sensor-01 sshd[1521]: Accepted password for fatima from 10.10.1.10 port 22
+2026-12-18T10:50:06Z cg-sensor-01 web-auth[1522]: Accepted password for charlie from 10.10.3.30 port 443
+2026-12-18T10:50:53Z cg-sensor-01 web-auth[1523]: Accepted password for hassan from 10.10.3.10 port 443
+2026-12-18T10:52:07Z cg-sensor-01 web-auth[1524]: Accepted password for charlie from 10.10.2.32 port 443
+2026-12-18T10:52:12Z cg-sensor-01 sshd[1525]: Session opened for user omar from 10.10.1.14 port 22
+2026-12-18T10:52:23Z cg-sensor-01 sshd[1526]: Accepted password for zara from 10.10.1.23 port 22
+2026-12-18T10:53:00Z cg-sensor-01 sshd[1527]: Accepted password for charlie from 10.10.3.34 port 22
+2026-12-18T10:53:11Z cg-sensor-01 web-auth[1528]: Accepted password for bob from 10.10.2.12 port 443
+2026-12-18T10:53:31Z cg-sensor-01 web-auth[1529]: Session closed for user omar from 10.10.2.35
+2026-12-18T10:53:32Z cg-sensor-01 vpn-gw[1530]: Accepted password for zara from 10.10.3.35 port 1194
+2026-12-18T10:54:45Z cg-sensor-01 sshd[1531]: Session closed for user fatima from 10.10.2.23
+2026-12-18T10:54:53Z cg-sensor-01 sshd[1532]: Accepted password for ethan from 10.10.3.18 port 22
+2026-12-18T10:54:59Z cg-sensor-01 web-auth[1533]: Accepted password for fatima from 10.10.2.38 port 443
+2026-12-18T10:56:01Z cg-sensor-01 sshd[1534]: Accepted password for hassan from 10.10.1.14 port 22
+2026-12-18T10:56:11Z cg-sensor-01 web-auth[1535]: Accepted password for charlie from 10.10.3.31 port 443
+2026-12-18T10:57:38Z cg-sensor-01 rdp-proxy[1536]: Accepted password for diana from 10.10.1.16 port 3389
+2026-12-18T10:59:11Z cg-sensor-01 vpn-gw[1537]: Accepted password for charlie from 10.10.1.12 port 1194
+2026-12-18T10:59:14Z cg-sensor-01 web-auth[1538]: Accepted password for bob from 10.10.3.35 port 443
+2026-12-18T10:59:27Z cg-sensor-01 web-auth[1539]: Accepted password for charlie from 10.10.1.14 port 443
+2026-12-18T11:00:01Z cg-sensor-01 sshd[1540]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:00:11Z cg-sensor-01 sshd[1541]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:00:20Z cg-sensor-01 sshd[1542]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:00:28Z cg-sensor-01 sshd[1543]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:00:38Z cg-sensor-01 sshd[1544]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:00:45Z cg-sensor-01 sshd[1545]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:00:54Z cg-sensor-01 sshd[1546]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:01:05Z cg-sensor-01 sshd[1547]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:01:12Z cg-sensor-01 sshd[1548]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:01:20Z cg-sensor-01 sshd[1549]: Accepted password for diana from 10.10.2.25 port 22
+2026-12-18T11:01:22Z cg-sensor-01 sshd[1550]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:01:28Z cg-sensor-01 web-auth[1551]: Accepted password for hassan from 10.10.2.18 port 443
+2026-12-18T11:01:31Z cg-sensor-01 sshd[1552]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:01:39Z cg-sensor-01 sshd[1553]: Accepted password for ethan from 10.10.2.14 port 22
+2026-12-18T11:01:39Z cg-sensor-01 sshd[1554]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:01:50Z cg-sensor-01 sshd[1555]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:01:57Z cg-sensor-01 sshd[1556]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:02:06Z cg-sensor-01 sshd[1557]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:02:16Z cg-sensor-01 sshd[1558]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:02:26Z cg-sensor-01 sshd[1559]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:02:35Z cg-sensor-01 sshd[1560]: Failed password for operator from 192.0.2.133 port 22
+2026-12-18T11:02:42Z cg-sensor-01 sshd[1561]: Failed password for root from 192.0.2.133 port 22
+2026-12-18T11:03:50Z cg-sensor-01 rdp-proxy[1562]: Session closed for user iqra from 10.10.2.29
+2026-12-18T11:04:16Z cg-sensor-01 sshd[1563]: Session closed for user hassan from 10.10.1.31
+2026-12-18T11:05:33Z cg-sensor-01 web-auth[1564]: Accepted password for omar from 10.10.3.31 port 443
+2026-12-18T11:06:53Z cg-sensor-01 web-auth[1565]: Accepted password for omar from 10.10.1.29 port 443
+2026-12-18T11:07:04Z cg-sensor-01 sshd[1566]: Accepted password for charlie from 10.10.1.24 port 22
+2026-12-18T11:09:03Z cg-sensor-01 web-auth[1567]: Accepted password for zara from 10.10.1.24 port 443
+2026-12-18T11:09:31Z cg-sensor-01 rdp-proxy[1568]: Accepted password for charlie from 10.10.1.11 port 3389
+2026-12-18T11:10:03Z cg-sensor-01 web-auth[1569]: Accepted password for ethan from 10.10.2.16 port 443
+2026-12-18T11:10:59Z cg-sensor-01 web-auth[1570]: Accepted password for charlie from 10.10.1.19 port 443
+2026-12-18T11:11:49Z cg-sensor-01 sshd[1571]: Session closed for user zara from 10.10.3.21
+2026-12-18T11:12:19Z cg-sensor-01 web-auth[1572]: Accepted password for fatima from 10.10.3.10 port 443
+2026-12-18T11:12:28Z cg-sensor-01 rdp-proxy[1573]: Accepted password for hassan from 10.10.1.28 port 3389
+2026-12-18T11:12:44Z cg-sensor-01 sshd[1574]: Accepted password for iqra from 10.10.3.23 port 22
+2026-12-18T11:12:45Z cg-sensor-01 sshd[1575]: Accepted password for hassan from 10.10.3.36 port 22
+2026-12-18T11:12:50Z cg-sensor-01 web-auth[1576]: Accepted password for charlie from 10.10.1.31 port 443
+2026-12-18T11:13:47Z cg-sensor-01 vpn-gw[1577]: Accepted password for omar from 10.10.2.13 port 1194
+2026-12-18T11:14:17Z cg-sensor-01 vpn-gw[1578]: Accepted password for zara from 10.10.2.30 port 1194
+2026-12-18T11:16:34Z cg-sensor-01 web-auth[1579]: Accepted password for zara from 10.10.3.14 port 443
+2026-12-18T11:17:02Z cg-sensor-01 vpn-gw[1580]: Failed password for iqra from 10.10.3.19 port 1194
+2026-12-18T11:18:25Z cg-sensor-01 rdp-proxy[1581]: Session closed for user omar from 10.10.3.25
+2026-12-18T11:19:03Z cg-sensor-01 vpn-gw[1582]: Session closed for user bob from 10.10.3.32
+2026-12-18T11:19:08Z cg-sensor-01 sshd[1583]: Accepted password for iqra from 10.10.2.14 port 22
+2026-12-18T11:19:30Z cg-sensor-01 web-auth[1584]: Accepted password for fatima from 10.10.1.30 port 443
+2026-12-18T11:20:37Z cg-sensor-01 vpn-gw[1585]: Failed password for hassan from 10.10.2.12 port 1194
+2026-12-18T11:20:55Z cg-sensor-01 vpn-gw[1586]: Session opened for user bob from 10.10.3.24 port 1194
+2026-12-18T11:22:11Z cg-sensor-01 ftp-auth[1587]: Session closed for user zara from 10.10.1.13
+2026-12-18T11:23:12Z cg-sensor-01 sshd[1588]: Accepted password for ethan from 10.10.2.29 port 22
+2026-12-18T11:24:42Z cg-sensor-01 vpn-gw[1589]: Accepted password for fatima from 10.10.1.28 port 1194
+2026-12-18T11:24:45Z cg-sensor-01 vpn-gw[1590]: Accepted password for zara from 10.10.3.29 port 1194
+2026-12-18T11:25:28Z cg-sensor-01 web-auth[1591]: Accepted password for charlie from 10.10.3.16 port 443
+2026-12-18T11:25:36Z cg-sensor-01 web-auth[1592]: Accepted password for hassan from 10.10.3.26 port 443
+2026-12-18T11:25:49Z cg-sensor-01 web-auth[1593]: Accepted password for zara from 10.10.2.34 port 443
+2026-12-18T11:26:11Z cg-sensor-01 sshd[1594]: Accepted password for alice from 10.10.2.22 port 22
+2026-12-18T11:26:40Z cg-sensor-01 web-auth[1595]: Accepted password for hassan from 10.10.3.33 port 443
+2026-12-18T11:27:48Z cg-sensor-01 rdp-proxy[1596]: Accepted password for zara from 10.10.3.21 port 3389
+2026-12-18T11:29:10Z cg-sensor-01 vpn-gw[1597]: Accepted password for omar from 10.10.3.29 port 1194
+2026-12-18T11:29:16Z cg-sensor-01 web-auth[1598]: Session closed for user iqra from 10.10.2.32
+2026-12-18T11:29:28Z cg-sensor-01 sshd[1599]: Accepted password for diana from 10.10.2.37 port 22
+2026-12-18T11:29:52Z cg-sensor-01 vpn-gw[1600]: Accepted password for hassan from 10.10.2.15 port 1194
+2026-12-18T11:31:20Z cg-sensor-01 web-auth[1601]: Accepted password for diana from 10.10.2.14 port 443
+2026-12-18T11:31:39Z cg-sensor-01 sshd[1602]: Accepted password for iqra from 10.10.1.29 port 22
+2026-12-18T11:31:50Z cg-sensor-01 sshd[1603]: Accepted password for bob from 10.10.1.28 port 22
+2026-12-18T11:32:38Z cg-sensor-01 rdp-proxy[1604]: Accepted password for omar from 10.10.2.34 port 3389
+2026-12-18T11:33:50Z cg-sensor-01 web-auth[1605]: Accepted password for charlie from 10.10.2.12 port 443
+2026-12-18T11:35:25Z cg-sensor-01 sshd[1606]: Accepted password for iqra from 10.10.1.21 port 22
+2026-12-18T11:36:09Z cg-sensor-01 vpn-gw[1607]: Session closed for user hassan from 10.10.2.14
+2026-12-18T11:36:10Z cg-sensor-01 sshd[1608]: Accepted password for charlie from 10.10.2.29 port 22
+2026-12-18T11:37:54Z cg-sensor-01 ftp-auth[1609]: Accepted password for ethan from 10.10.2.30 port 21
+2026-12-18T11:38:55Z cg-sensor-01 web-auth[1610]: Session closed for user bob from 10.10.3.29
+2026-12-18T11:38:58Z cg-sensor-01 sshd[1611]: Accepted password for diana from 10.10.2.23 port 22
+2026-12-18T11:39:10Z cg-sensor-01 sshd[1612]: Accepted password for bob from 10.10.2.13 port 22
+2026-12-18T11:39:40Z cg-sensor-01 web-auth[1613]: Accepted password for zara from 10.10.3.37 port 443
+2026-12-18T11:41:19Z cg-sensor-01 web-auth[1614]: Accepted password for alice from 10.10.1.10 port 443
+2026-12-18T11:41:22Z cg-sensor-01 web-auth[1615]: Accepted password for hassan from 10.10.1.10 port 443
+2026-12-18T11:41:25Z cg-sensor-01 web-auth[1616]: Session closed for user zara from 10.10.1.13
+2026-12-18T11:41:53Z cg-sensor-01 sshd[1617]: Accepted password for hassan from 10.10.2.11 port 22
+2026-12-18T11:41:54Z cg-sensor-01 web-auth[1618]: Session opened for user omar from 10.10.2.23 port 443
+2026-12-18T11:42:40Z cg-sensor-01 rdp-proxy[1619]: Accepted password for omar from 10.10.2.12 port 3389
+2026-12-18T11:42:47Z cg-sensor-01 web-auth[1620]: Session closed for user zara from 10.10.3.18
+2026-12-18T11:44:00Z cg-sensor-01 ftp-auth[1621]: Session closed for user ethan from 10.10.1.16
+2026-12-18T11:44:27Z cg-sensor-01 web-auth[1622]: Session closed for user fatima from 10.10.3.11
+2026-12-18T11:45:24Z cg-sensor-01 sshd[1623]: Accepted password for bob from 10.10.3.25 port 22
+2026-12-18T11:45:36Z cg-sensor-01 web-auth[1624]: Accepted password for charlie from 10.10.1.17 port 443
+2026-12-18T11:46:20Z cg-sensor-01 sshd[1625]: Accepted password for alice from 10.10.2.17 port 22
+2026-12-18T11:46:38Z cg-sensor-01 rdp-proxy[1626]: Accepted password for bob from 10.10.3.31 port 3389
+2026-12-18T11:47:02Z cg-sensor-01 rdp-proxy[1627]: Accepted password for hassan from 10.10.2.34 port 3389
+2026-12-18T11:47:12Z cg-sensor-01 ftp-auth[1628]: Accepted password for diana from 10.10.1.11 port 21
+2026-12-18T11:48:05Z cg-sensor-01 vpn-gw[1629]: Accepted password for fatima from 10.10.1.39 port 1194
+2026-12-18T11:48:46Z cg-sensor-01 vpn-gw[1630]: Accepted password for zara from 10.10.3.39 port 1194
+2026-12-18T11:48:57Z cg-sensor-01 sshd[1631]: Accepted password for zara from 10.10.1.32 port 22
+2026-12-18T11:50:23Z cg-sensor-01 rdp-proxy[1632]: Accepted password for iqra from 10.10.2.16 port 3389
+2026-12-18T11:50:47Z cg-sensor-01 sshd[1633]: Accepted password for diana from 10.10.2.23 port 22
+2026-12-18T11:51:45Z cg-sensor-01 vpn-gw[1634]: Accepted password for diana from 10.10.2.11 port 1194
+2026-12-18T11:51:51Z cg-sensor-01 sshd[1635]: Session opened for user diana from 10.10.1.12 port 22
+2026-12-18T11:52:32Z cg-sensor-01 rdp-proxy[1636]: Accepted password for bob from 10.10.3.13 port 3389
+2026-12-18T11:53:32Z cg-sensor-01 web-auth[1637]: Accepted password for alice from 10.10.2.21 port 443
+2026-12-18T11:53:37Z cg-sensor-01 ftp-auth[1638]: Accepted password for iqra from 10.10.2.14 port 21
+2026-12-18T11:56:07Z cg-sensor-01 sshd[1639]: Session closed for user diana from 10.10.1.32
+2026-12-18T11:56:20Z cg-sensor-01 sshd[1640]: Accepted password for hassan from 10.10.3.35 port 22
+2026-12-18T11:56:38Z cg-sensor-01 vpn-gw[1641]: Accepted password for hassan from 10.10.1.18 port 1194
+2026-12-18T11:57:14Z cg-sensor-01 web-auth[1642]: Accepted password for hassan from 10.10.3.10 port 443
+2026-12-18T11:57:44Z cg-sensor-01 vpn-gw[1643]: Accepted password for hassan from 10.10.2.37 port 1194
+2026-12-18T11:58:14Z cg-sensor-01 sshd[1644]: Accepted password for iqra from 10.10.3.34 port 22
+2026-12-18T11:58:51Z cg-sensor-01 ftp-auth[1645]: Accepted password for hassan from 10.10.1.35 port 21
+2026-12-18T11:59:32Z cg-sensor-01 sshd[1646]: Accepted password for zara from 10.10.2.11 port 22
+2026-12-18T11:59:39Z cg-sensor-01 web-auth[1647]: Accepted password for charlie from 10.10.3.34 port 443
+2026-12-18T11:59:50Z cg-sensor-01 sshd[1648]: Accepted password for fatima from 10.10.3.20 port 22
+2026-12-18T12:00:09Z cg-sensor-01 sshd[1649]: Session closed for user ethan from 10.10.1.24
+2026-12-18T12:00:25Z cg-sensor-01 sshd[1650]: Session closed for user ethan from 10.10.3.29
+2026-12-18T12:01:01Z cg-sensor-01 sshd[1651]: Accepted password for diana from 10.10.2.33 port 22
+2026-12-18T12:02:43Z cg-sensor-01 sshd[1652]: Accepted password for charlie from 10.10.3.26 port 22
+2026-12-18T12:03:02Z cg-sensor-01 vpn-gw[1653]: Accepted password for ethan from 10.10.2.19 port 1194
+2026-12-18T12:03:17Z cg-sensor-01 web-auth[1654]: Session opened for user fatima from 10.10.2.30 port 443
+2026-12-18T12:03:17Z cg-sensor-01 ftp-auth[1655]: Session closed for user fatima from 10.10.2.21
+2026-12-18T12:03:49Z cg-sensor-01 web-auth[1656]: Accepted password for ethan from 10.10.3.35 port 443
+2026-12-18T12:03:53Z cg-sensor-01 web-auth[1657]: Accepted password for alice from 10.10.2.28 port 443
+2026-12-18T12:04:11Z cg-sensor-01 vpn-gw[1658]: Session closed for user iqra from 10.10.2.29
+2026-12-18T12:05:25Z cg-sensor-01 web-auth[1659]: Accepted password for alice from 10.10.3.17 port 443
+2026-12-18T12:05:38Z cg-sensor-01 vpn-gw[1660]: Accepted password for alice from 10.10.1.38 port 1194
+2026-12-18T12:07:17Z cg-sensor-01 web-auth[1661]: Session closed for user charlie from 10.10.1.20
+2026-12-18T12:08:52Z cg-sensor-01 web-auth[1662]: Accepted password for bob from 10.10.2.35 port 443
+2026-12-18T12:09:04Z cg-sensor-01 web-auth[1663]: Accepted password for fatima from 10.10.2.39 port 443
+2026-12-18T12:09:17Z cg-sensor-01 sshd[1664]: Accepted password for zara from 10.10.1.20 port 22
+2026-12-18T12:10:00Z cg-sensor-01 vpn-gw[1665]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:10:14Z cg-sensor-01 vpn-gw[1666]: Failed password for diana from 203.0.113.199 port 1194
+2026-12-18T12:10:30Z cg-sensor-01 vpn-gw[1667]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:10:43Z cg-sensor-01 vpn-gw[1668]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:10:56Z cg-sensor-01 vpn-gw[1669]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:11:11Z cg-sensor-01 vpn-gw[1670]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:11:24Z cg-sensor-01 vpn-gw[1671]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:11:39Z cg-sensor-01 vpn-gw[1672]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:11:53Z cg-sensor-01 vpn-gw[1673]: Failed password for admin from 203.0.113.199 port 1194
+2026-12-18T12:12:11Z cg-sensor-01 vpn-gw[1674]: Accepted password for diana from 203.0.113.199 port 1194
+2026-12-18T12:13:20Z cg-sensor-01 sshd[1675]: Session opened for user fatima from 10.10.1.11 port 22
+2026-12-18T12:14:49Z cg-sensor-01 rdp-proxy[1676]: Session closed for user charlie from 10.10.3.18
+2026-12-18T12:16:24Z cg-sensor-01 sshd[1677]: Accepted password for hassan from 10.10.2.33 port 22
+2026-12-18T12:17:17Z cg-sensor-01 sshd[1678]: Accepted password for zara from 10.10.3.22 port 22
+2026-12-18T12:17:33Z cg-sensor-01 ftp-auth[1679]: Accepted password for zara from 10.10.2.32 port 21
+2026-12-18T12:17:38Z cg-sensor-01 rdp-proxy[1680]: Accepted password for iqra from 10.10.1.10 port 3389
+2026-12-18T12:18:19Z cg-sensor-01 vpn-gw[1681]: Accepted password for diana from 10.10.1.16 port 1194
+2026-12-18T12:18:22Z cg-sensor-01 sshd[1682]: Accepted password for charlie from 10.10.2.12 port 22
+2026-12-18T12:19:24Z cg-sensor-01 vpn-gw[1683]: Accepted password for zara from 10.10.2.28 port 1194
+2026-12-18T12:20:09Z cg-sensor-01 vpn-gw[1684]: Accepted password for ethan from 10.10.1.13 port 1194
+2026-12-18T12:20:12Z cg-sensor-01 vpn-gw[1685]: Accepted password for zara from 10.10.3.25 port 1194
+2026-12-18T12:22:30Z cg-sensor-01 sshd[1686]: Accepted password for hassan from 10.10.3.24 port 22
+2026-12-18T12:23:12Z cg-sensor-01 web-auth[1687]: Accepted password for alice from 10.10.3.25 port 443
+2026-12-18T12:23:20Z cg-sensor-01 rdp-proxy[1688]: Accepted password for omar from 10.10.1.26 port 3389
+2026-12-18T12:25:10Z cg-sensor-01 sshd[1689]: Accepted password for charlie from 10.10.1.25 port 22
+2026-12-18T12:25:24Z cg-sensor-01 web-auth[1690]: Accepted password for bob from 10.10.2.32 port 443
+2026-12-18T12:25:58Z cg-sensor-01 web-auth[1691]: Accepted password for charlie from 10.10.3.10 port 443
+2026-12-18T12:26:58Z cg-sensor-01 web-auth[1692]: Session closed for user charlie from 10.10.2.33
+2026-12-18T12:28:14Z cg-sensor-01 web-auth[1693]: Accepted password for charlie from 10.10.2.26 port 443
+2026-12-18T12:28:20Z cg-sensor-01 web-auth[1694]: Accepted password for ethan from 10.10.1.24 port 443
+2026-12-18T12:29:24Z cg-sensor-01 rdp-proxy[1695]: Accepted password for omar from 10.10.3.25 port 3389
+2026-12-18T12:30:22Z cg-sensor-01 sshd[1696]: Accepted password for fatima from 10.10.2.12 port 22
+2026-12-18T12:30:37Z cg-sensor-01 sshd[1697]: Accepted password for zara from 10.10.1.32 port 22
+2026-12-18T12:30:51Z cg-sensor-01 web-auth[1698]: Accepted password for alice from 10.10.1.17 port 443
+2026-12-18T12:31:05Z cg-sensor-01 web-auth[1699]: Accepted password for ethan from 10.10.1.36 port 443
+2026-12-18T12:31:06Z cg-sensor-01 sshd[1700]: Accepted password for diana from 10.10.1.34 port 22
+2026-12-18T12:32:31Z cg-sensor-01 web-auth[1701]: Accepted password for bob from 10.10.1.23 port 443
+2026-12-18T12:32:34Z cg-sensor-01 web-auth[1702]: Accepted password for zara from 10.10.1.38 port 443
+2026-12-18T12:32:53Z cg-sensor-01 sshd[1703]: Accepted password for iqra from 10.10.2.37 port 22
+2026-12-18T12:33:11Z cg-sensor-01 sshd[1704]: Accepted password for diana from 10.10.1.31 port 22
+2026-12-18T12:33:35Z cg-sensor-01 vpn-gw[1705]: Session opened for user bob from 10.10.1.30 port 1194
+2026-12-18T12:34:41Z cg-sensor-01 web-auth[1706]: Session closed for user alice from 10.10.3.25
+2026-12-18T12:34:45Z cg-sensor-01 sshd[1707]: Accepted password for alice from 10.10.1.36 port 22
+2026-12-18T12:34:57Z cg-sensor-01 web-auth[1708]: Session closed for user ethan from 10.10.2.36
+2026-12-18T12:35:14Z cg-sensor-01 sshd[1709]: Accepted password for zara from 10.10.1.24 port 22
+2026-12-18T12:35:42Z cg-sensor-01 sshd[1710]: Session closed for user zara from 10.10.2.27
+2026-12-18T12:36:18Z cg-sensor-01 ftp-auth[1711]: Accepted password for bob from 10.10.2.38 port 21
+2026-12-18T12:36:29Z cg-sensor-01 rdp-proxy[1712]: Accepted password for alice from 10.10.2.26 port 3389
+2026-12-18T12:36:38Z cg-sensor-01 sshd[1713]: Accepted password for omar from 10.10.2.38 port 22
+2026-12-18T12:36:55Z cg-sensor-01 vpn-gw[1714]: Session closed for user alice from 10.10.3.31
+2026-12-18T12:37:48Z cg-sensor-01 sshd[1715]: Accepted password for fatima from 10.10.2.19 port 22
+2026-12-18T12:37:54Z cg-sensor-01 web-auth[1716]: Accepted password for fatima from 10.10.2.25 port 443
+2026-12-18T12:38:01Z cg-sensor-01 web-auth[1717]: Accepted password for fatima from 10.10.3.32 port 443
+2026-12-18T12:39:21Z cg-sensor-01 sshd[1718]: Session closed for user fatima from 10.10.2.19
+2026-12-18T12:41:10Z cg-sensor-01 web-auth[1719]: Accepted password for charlie from 10.10.2.34 port 443
+2026-12-18T12:41:30Z cg-sensor-01 vpn-gw[1720]: Accepted password for hassan from 10.10.2.30 port 1194
+2026-12-18T12:41:38Z cg-sensor-01 web-auth[1721]: Accepted password for alice from 10.10.1.32 port 443
+2026-12-18T12:42:42Z cg-sensor-01 web-auth[1722]: Session closed for user charlie from 10.10.2.36
+2026-12-18T12:43:55Z cg-sensor-01 vpn-gw[1723]: Session closed for user iqra from 10.10.1.26
+2026-12-18T12:44:41Z cg-sensor-01 web-auth[1724]: Accepted password for charlie from 10.10.3.18 port 443
+2026-12-18T12:44:41Z cg-sensor-01 web-auth[1725]: Accepted password for hassan from 10.10.2.15 port 443
+2026-12-18T12:45:12Z cg-sensor-01 ftp-auth[1726]: Accepted password for zara from 10.10.3.16 port 21
+2026-12-18T12:46:14Z cg-sensor-01 sshd[1727]: Accepted password for zara from 10.10.1.15 port 22
+2026-12-18T12:46:25Z cg-sensor-01 ftp-auth[1728]: Accepted password for zara from 10.10.1.38 port 21
+2026-12-18T12:48:21Z cg-sensor-01 web-auth[1729]: Session opened for user alice from 10.10.1.23 port 443
+2026-12-18T12:50:27Z cg-sensor-01 sshd[1730]: Accepted password for alice from 10.10.3.15 port 22
+2026-12-18T12:52:06Z cg-sensor-01 web-auth[1731]: Accepted password for iqra from 10.10.1.27 port 443
+2026-12-18T12:52:53Z cg-sensor-01 sshd[1732]: Accepted password for omar from 10.10.1.24 port 22
+2026-12-18T12:54:37Z cg-sensor-01 ftp-auth[1733]: Accepted password for fatima from 10.10.1.14 port 21
+2026-12-18T12:55:24Z cg-sensor-01 vpn-gw[1734]: Accepted password for iqra from 10.10.3.23 port 1194
+2026-12-18T12:55:32Z cg-sensor-01 rdp-proxy[1735]: Accepted password for alice from 10.10.1.34 port 3389
+2026-12-18T12:55:55Z cg-sensor-01 sshd[1736]: Accepted password for bob from 10.10.1.10 port 22
+2026-12-18T12:56:15Z cg-sensor-01 web-auth[1737]: Accepted password for fatima from 10.10.2.13 port 443
+2026-12-18T12:57:42Z cg-sensor-01 rdp-proxy[1738]: Accepted password for ethan from 10.10.2.20 port 3389
+2026-12-18T12:58:57Z cg-sensor-01 rdp-proxy[1739]: Session closed for user diana from 10.10.1.14
+2026-12-18T12:59:39Z cg-sensor-01 web-auth[1740]: Accepted password for iqra from 10.10.3.15 port 443
+2026-12-18T13:00:12Z cg-sensor-01 sshd[1741]: Accepted password for hassan from 10.10.2.12 port 22
+2026-12-18T13:04:20Z cg-sensor-01 web-auth[1742]: Session opened for user ethan from 10.10.1.38 port 443
+2026-12-18T13:04:53Z cg-sensor-01 vpn-gw[1743]: Accepted password for omar from 10.10.2.21 port 1194
+2026-12-18T13:05:26Z cg-sensor-01 sshd[1744]: Accepted password for zara from 10.10.2.23 port 22
+2026-12-18T13:06:23Z cg-sensor-01 sshd[1745]: Session closed for user zara from 10.10.1.10
+2026-12-18T13:06:24Z cg-sensor-01 web-auth[1746]: Accepted password for omar from 10.10.3.13 port 443
+2026-12-18T13:07:21Z cg-sensor-01 rdp-proxy[1747]: Accepted password for bob from 10.10.3.34 port 3389
+2026-12-18T13:08:24Z cg-sensor-01 vpn-gw[1748]: Accepted password for alice from 10.10.1.11 port 1194
+2026-12-18T13:09:02Z cg-sensor-01 web-auth[1749]: Accepted password for ethan from 10.10.3.22 port 443
+2026-12-18T13:09:12Z cg-sensor-01 rdp-proxy[1750]: Session closed for user omar from 10.10.1.15
+2026-12-18T13:10:00Z cg-sensor-01 ftp-auth[1751]: Failed password for invalid user ftp_svc from 198.51.100.204 port 21
+2026-12-18T13:10:26Z cg-sensor-01 vpn-gw[1752]: Session closed for user charlie from 10.10.3.38
+2026-12-18T13:10:30Z cg-sensor-01 sshd[1753]: Accepted password for diana from 10.10.1.20 port 22
+2026-12-18T13:10:31Z cg-sensor-01 vpn-gw[1754]: Accepted password for ethan from 10.10.1.37 port 1194
+2026-12-18T13:10:38Z cg-sensor-01 sshd[1755]: Session closed for user fatima from 10.10.2.14
+2026-12-18T13:10:58Z cg-sensor-01 vpn-gw[1756]: Accepted password for alice from 10.10.2.22 port 1194
+2026-12-18T13:11:28Z cg-sensor-01 vpn-gw[1757]: Accepted password for diana from 10.10.1.18 port 1194
+2026-12-18T13:11:30Z cg-sensor-01 ftp-auth[1758]: Failed password for invalid user backup from 198.51.100.204 port 21
+2026-12-18T13:12:16Z cg-sensor-01 web-auth[1759]: Accepted password for omar from 10.10.1.21 port 443
+2026-12-18T13:12:58Z cg-sensor-01 sshd[1760]: Accepted password for fatima from 10.10.2.22 port 22
+2026-12-18T13:13:01Z cg-sensor-01 ftp-auth[1761]: Failed password for root from 198.51.100.204 port 21
+2026-12-18T13:14:30Z cg-sensor-01 ftp-auth[1762]: Failed password for invalid user backup from 198.51.100.204 port 21
+2026-12-18T13:14:45Z cg-sensor-01 sshd[1763]: Session opened for user omar from 10.10.1.19 port 22
+2026-12-18T13:14:53Z cg-sensor-01 sshd[1764]: Accepted password for bob from 10.10.1.10 port 22
+2026-12-18T13:15:51Z cg-sensor-01 sshd[1765]: Accepted password for alice from 10.10.3.21 port 22
+2026-12-18T13:16:02Z cg-sensor-01 ftp-auth[1766]: Failed password for root from 198.51.100.204 port 21
+2026-12-18T13:16:27Z cg-sensor-01 sshd[1767]: Accepted password for alice from 10.10.1.12 port 22
+2026-12-18T13:17:15Z cg-sensor-01 web-auth[1768]: Accepted password for ethan from 10.10.1.30 port 443
+2026-12-18T13:17:31Z cg-sensor-01 ftp-auth[1769]: Failed password for root from 198.51.100.204 port 21
+2026-12-18T13:17:45Z cg-sensor-01 rdp-proxy[1770]: Accepted password for diana from 10.10.1.39 port 3389
+2026-12-18T13:18:21Z cg-sensor-01 vpn-gw[1771]: Accepted password for fatima from 10.10.3.11 port 1194
+2026-12-18T13:18:29Z cg-sensor-01 sshd[1772]: Accepted password for fatima from 10.10.3.10 port 22
+2026-12-18T13:18:39Z cg-sensor-01 web-auth[1773]: Accepted password for hassan from 10.10.2.38 port 443
+2026-12-18T13:19:00Z cg-sensor-01 ftp-auth[1774]: Failed password for invalid user backup from 198.51.100.204 port 21
+2026-12-18T13:20:09Z cg-sensor-01 vpn-gw[1775]: Accepted password for zara from 10.10.1.28 port 1194
+2026-12-18T13:20:32Z cg-sensor-01 ftp-auth[1776]: Failed password for invalid user ftp_svc from 198.51.100.204 port 21
+2026-12-18T13:21:12Z cg-sensor-01 vpn-gw[1777]: Accepted password for omar from 10.10.3.17 port 1194
+2026-12-18T13:21:28Z cg-sensor-01 sshd[1778]: Session closed for user omar from 10.10.1.13
+2026-12-18T13:22:00Z cg-sensor-01 ftp-auth[1779]: Failed password for invalid user ftp_svc from 198.51.100.204 port 21
+2026-12-18T13:23:02Z cg-sensor-01 web-auth[1780]: Session opened for user ethan from 10.10.1.16 port 443
+2026-12-18T13:23:31Z cg-sensor-01 ftp-auth[1781]: Failed password for root from 198.51.100.204 port 21
+2026-12-18T13:25:00Z cg-sensor-01 ftp-auth[1782]: Failed password for invalid user ftp_svc from 198.51.100.204 port 21
+2026-12-18T13:25:20Z cg-sensor-01 sshd[1783]: Accepted password for fatima from 10.10.2.14 port 22
+2026-12-18T13:25:46Z cg-sensor-01 web-auth[1784]: Accepted password for zara from 10.10.2.29 port 443
+2026-12-18T13:26:19Z cg-sensor-01 vpn-gw[1785]: Accepted password for hassan from 10.10.3.38 port 1194
+2026-12-18T13:26:31Z cg-sensor-01 ftp-auth[1786]: Failed password for root from 198.51.100.204 port 21
+2026-12-18T13:26:34Z cg-sensor-01 vpn-gw[1787]: Session closed for user hassan from 10.10.3.18
+2026-12-18T13:26:59Z cg-sensor-01 web-auth[1788]: Accepted password for ethan from 10.10.3.10 port 443
+2026-12-18T13:27:21Z cg-sensor-01 web-auth[1789]: Accepted password for omar from 10.10.2.19 port 443
+2026-12-18T13:27:37Z cg-sensor-01 web-auth[1790]: Accepted password for ethan from 10.10.1.13 port 443
+2026-12-18T13:28:57Z cg-sensor-01 sshd[1791]: Session closed for user omar from 10.10.3.38
+2026-12-18T13:29:32Z cg-sensor-01 vpn-gw[1792]: Accepted password for iqra from 10.10.2.10 port 1194
+2026-12-18T13:30:42Z cg-sensor-01 vpn-gw[1793]: Accepted password for diana from 10.10.2.25 port 1194
+2026-12-18T13:31:37Z cg-sensor-01 vpn-gw[1794]: Accepted password for fatima from 10.10.2.23 port 1194
+2026-12-18T13:32:08Z cg-sensor-01 vpn-gw[1795]: Accepted password for diana from 10.10.1.21 port 1194
+2026-12-18T13:32:12Z cg-sensor-01 vpn-gw[1796]: Accepted password for diana from 10.10.2.10 port 1194
+2026-12-18T13:32:27Z cg-sensor-01 web-auth[1797]: Accepted password for zara from 10.10.3.31 port 443
+2026-12-18T13:32:43Z cg-sensor-01 sshd[1798]: Session opened for user hassan from 10.10.3.38 port 22
+2026-12-18T13:35:34Z cg-sensor-01 web-auth[1799]: Accepted password for omar from 10.10.2.35 port 443
+2026-12-18T13:35:37Z cg-sensor-01 sshd[1800]: Accepted password for bob from 10.10.3.16 port 22
+2026-12-18T13:36:24Z cg-sensor-01 web-auth[1801]: Session closed for user zara from 10.10.2.10
+2026-12-18T13:36:26Z cg-sensor-01 ftp-auth[1802]: Accepted password for ethan from 10.10.2.37 port 21
+2026-12-18T13:37:46Z cg-sensor-01 ftp-auth[1803]: Session closed for user hassan from 10.10.2.26
+2026-12-18T13:38:47Z cg-sensor-01 web-auth[1804]: Session closed for user omar from 10.10.2.17
+2026-12-18T13:39:07Z cg-sensor-01 sshd[1805]: Accepted password for alice from 10.10.3.26 port 22
+2026-12-18T13:39:36Z cg-sensor-01 vpn-gw[1806]: Accepted password for ethan from 10.10.2.37 port 1194
+2026-12-18T13:40:23Z cg-sensor-01 web-auth[1807]: Accepted password for hassan from 10.10.2.18 port 443
+2026-12-18T13:41:36Z cg-sensor-01 sshd[1808]: Accepted password for ethan from 10.10.2.10 port 22
+2026-12-18T13:41:38Z cg-sensor-01 vpn-gw[1809]: Accepted password for zara from 10.10.1.20 port 1194
+2026-12-18T13:42:19Z cg-sensor-01 web-auth[1810]: Accepted password for charlie from 10.10.2.20 port 443
+2026-12-18T13:43:20Z cg-sensor-01 rdp-proxy[1811]: Accepted password for hassan from 10.10.2.32 port 3389
+2026-12-18T13:43:46Z cg-sensor-01 vpn-gw[1812]: Accepted password for iqra from 10.10.3.32 port 1194
+2026-12-18T13:44:35Z cg-sensor-01 web-auth[1813]: Accepted password for bob from 10.10.2.27 port 443
+2026-12-18T13:45:05Z cg-sensor-01 rdp-proxy[1814]: Accepted password for diana from 10.10.3.24 port 3389
+2026-12-18T13:45:25Z cg-sensor-01 vpn-gw[1815]: Session closed for user ethan from 10.10.2.36
+2026-12-18T13:47:42Z cg-sensor-01 web-auth[1816]: Accepted password for bob from 10.10.1.25 port 443
+2026-12-18T13:48:04Z cg-sensor-01 web-auth[1817]: Accepted password for zara from 10.10.3.19 port 443
+2026-12-18T13:48:27Z cg-sensor-01 web-auth[1818]: Accepted password for hassan from 10.10.1.10 port 443
+2026-12-18T13:48:28Z cg-sensor-01 rdp-proxy[1819]: Session closed for user hassan from 10.10.3.16
+2026-12-18T13:48:30Z cg-sensor-01 rdp-proxy[1820]: Accepted password for iqra from 10.10.2.16 port 3389
+2026-12-18T13:48:55Z cg-sensor-01 sshd[1821]: Accepted password for bob from 10.10.1.30 port 22
+2026-12-18T13:49:04Z cg-sensor-01 web-auth[1822]: Accepted password for zara from 10.10.3.12 port 443
+2026-12-18T13:49:45Z cg-sensor-01 web-auth[1823]: Accepted password for diana from 10.10.1.15 port 443
+2026-12-18T13:50:21Z cg-sensor-01 sshd[1824]: Accepted password for bob from 10.10.3.34 port 22
+2026-12-18T13:50:51Z cg-sensor-01 vpn-gw[1825]: Accepted password for fatima from 10.10.1.16 port 1194
+2026-12-18T13:52:20Z cg-sensor-01 ftp-auth[1826]: Session closed for user hassan from 10.10.3.27
+2026-12-18T13:55:11Z cg-sensor-01 sshd[1827]: Accepted password for hassan from 10.10.1.36 port 22
+2026-12-18T13:56:10Z cg-sensor-01 vpn-gw[1828]: Accepted password for alice from 10.10.2.22 port 1194
+2026-12-18T13:56:49Z cg-sensor-01 web-auth[1829]: Accepted password for hassan from 10.10.2.11 port 443
+2026-12-18T13:57:46Z cg-sensor-01 web-auth[1830]: Session closed for user alice from 10.10.3.31
+2026-12-18T13:59:04Z cg-sensor-01 web-auth[1831]: Session closed for user diana from 10.10.1.36
+2026-12-18T13:59:57Z cg-sensor-01 vpn-gw[1832]: Accepted password for omar from 10.10.1.35 port 1194
+2026-12-18T14:00:24Z cg-sensor-01 web-auth[1833]: Accepted password for zara from 10.10.2.17 port 443
+2026-12-18T14:00:39Z cg-sensor-01 sshd[1834]: Accepted password for ethan from 10.10.2.33 port 22
+2026-12-18T14:02:24Z cg-sensor-01 sshd[1835]: Accepted password for omar from 10.10.2.36 port 22
+2026-12-18T14:03:01Z cg-sensor-01 web-auth[1836]: Accepted password for ethan from 10.10.3.22 port 443
+2026-12-18T14:03:32Z cg-sensor-01 web-auth[1837]: Accepted password for diana from 10.10.2.13 port 443
+2026-12-18T14:05:33Z cg-sensor-01 vpn-gw[1838]: Accepted password for iqra from 10.10.2.24 port 1194
+2026-12-18T14:06:48Z cg-sensor-01 sshd[1839]: Accepted password for fatima from 10.10.1.20 port 22
+2026-12-18T14:06:57Z cg-sensor-01 sshd[1840]: Accepted password for charlie from 10.10.1.16 port 22
+2026-12-18T14:09:36Z cg-sensor-01 web-auth[1841]: Accepted password for ethan from 10.10.1.30 port 443
+2026-12-18T14:10:36Z cg-sensor-01 sshd[1842]: Accepted password for ethan from 10.10.1.12 port 22
+2026-12-18T14:10:50Z cg-sensor-01 web-auth[1843]: Accepted password for ethan from 10.10.1.21 port 443
+2026-12-18T14:10:52Z cg-sensor-01 sshd[1844]: Session opened for user fatima from 10.10.1.19 port 22
+2026-12-18T14:11:04Z cg-sensor-01 web-auth[1845]: Accepted password for bob from 10.10.3.32 port 443
+2026-12-18T14:11:09Z cg-sensor-01 sshd[1846]: Accepted password for omar from 10.10.1.12 port 22
+2026-12-18T14:11:51Z cg-sensor-01 sshd[1847]: Session closed for user fatima from 10.10.2.32
+2026-12-18T14:12:12Z cg-sensor-01 rdp-proxy[1848]: Accepted password for iqra from 10.10.2.23 port 3389
+2026-12-18T14:12:13Z cg-sensor-01 web-auth[1849]: Accepted password for diana from 10.10.2.25 port 443
+2026-12-18T14:12:54Z cg-sensor-01 vpn-gw[1850]: Session closed for user charlie from 10.10.1.36
+2026-12-18T14:13:30Z cg-sensor-01 sshd[1851]: Accepted password for fatima from 10.10.2.17 port 22
+2026-12-18T14:13:44Z cg-sensor-01 sshd[1852]: Accepted password for omar from 10.10.1.14 port 22
+2026-12-18T14:14:44Z cg-sensor-01 web-auth[1853]: Session opened for user ethan from 10.10.1.17 port 443
+2026-12-18T14:15:09Z cg-sensor-01 sshd[1854]: Accepted password for fatima from 10.10.1.14 port 22
+2026-12-18T14:15:44Z cg-sensor-01 web-auth[1855]: Session closed for user fatima from 10.10.2.33
+2026-12-18T14:15:52Z cg-sensor-01 sshd[1856]: Accepted password for omar from 10.10.3.22 port 22
+2026-12-18T14:16:31Z cg-sensor-01 sshd[1857]: Accepted password for iqra from 10.10.3.18 port 22
+2026-12-18T14:17:02Z cg-sensor-01 sshd[1858]: Session closed for user fatima from 10.10.3.20
+2026-12-18T14:17:15Z cg-sensor-01 vpn-gw[1859]: Session closed for user omar from 10.10.3.20
+2026-12-18T14:17:32Z cg-sensor-01 sshd[1860]: Accepted password for fatima from 10.10.1.38 port 22
+2026-12-18T14:19:13Z cg-sensor-01 web-auth[1861]: Accepted password for hassan from 10.10.2.15 port 443
+2026-12-18T14:20:46Z cg-sensor-01 sshd[1862]: Accepted password for alice from 10.10.2.17 port 22
+2026-12-18T14:21:07Z cg-sensor-01 sshd[1863]: Accepted password for fatima from 10.10.2.26 port 22
+2026-12-18T14:21:42Z cg-sensor-01 ftp-auth[1864]: Accepted password for ethan from 10.10.1.18 port 21
+2026-12-18T14:23:15Z cg-sensor-01 web-auth[1865]: Accepted password for fatima from 10.10.1.38 port 443
+2026-12-18T14:23:51Z cg-sensor-01 sshd[1866]: Accepted password for hassan from 10.10.2.37 port 22
+2026-12-18T14:24:37Z cg-sensor-01 sshd[1867]: Accepted password for zara from 10.10.1.32 port 22
+2026-12-18T14:24:48Z cg-sensor-01 vpn-gw[1868]: Accepted password for bob from 10.10.2.31 port 1194
+2026-12-18T14:25:37Z cg-sensor-01 vpn-gw[1869]: Accepted password for bob from 10.10.2.21 port 1194
+2026-12-18T14:25:49Z cg-sensor-01 sshd[1870]: Accepted password for bob from 10.10.2.22 port 22
+2026-12-18T14:26:06Z cg-sensor-01 sshd[1871]: Session closed for user fatima from 10.10.3.21
+2026-12-18T14:26:18Z cg-sensor-01 sshd[1872]: Session closed for user alice from 10.10.1.34
+2026-12-18T14:26:36Z cg-sensor-01 vpn-gw[1873]: Accepted password for charlie from 10.10.2.26 port 1194
+2026-12-18T14:29:23Z cg-sensor-01 ftp-auth[1874]: Session closed for user zara from 10.10.2.30
+2026-12-18T14:30:01Z cg-sensor-01 rdp-proxy[1875]: Failed password for deploy from 192.0.2.88 port 3389
+2026-12-18T14:30:07Z cg-sensor-01 rdp-proxy[1876]: Failed password for deploy from 192.0.2.88 port 3389
+2026-12-18T14:30:11Z cg-sensor-01 rdp-proxy[1877]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:30:16Z cg-sensor-01 rdp-proxy[1878]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:30:21Z cg-sensor-01 rdp-proxy[1879]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:30:26Z cg-sensor-01 rdp-proxy[1880]: Failed password for deploy from 192.0.2.88 port 3389
+2026-12-18T14:30:30Z cg-sensor-01 rdp-proxy[1881]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:30:37Z cg-sensor-01 rdp-proxy[1882]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:30:41Z cg-sensor-01 rdp-proxy[1883]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:30:46Z cg-sensor-01 rdp-proxy[1884]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:30:52Z cg-sensor-01 rdp-proxy[1885]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:30:55Z cg-sensor-01 rdp-proxy[1886]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:31:01Z cg-sensor-01 rdp-proxy[1887]: Failed password for deploy from 192.0.2.88 port 3389
+2026-12-18T14:31:07Z cg-sensor-01 rdp-proxy[1888]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:31:12Z cg-sensor-01 rdp-proxy[1889]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:31:13Z cg-sensor-01 sshd[1890]: Session closed for user omar from 10.10.3.23
+2026-12-18T14:31:15Z cg-sensor-01 rdp-proxy[1891]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:31:22Z cg-sensor-01 rdp-proxy[1892]: Failed password for deploy from 192.0.2.88 port 3389
+2026-12-18T14:31:24Z cg-sensor-01 sshd[1893]: Accepted password for alice from 10.10.2.27 port 22
+2026-12-18T14:31:25Z cg-sensor-01 rdp-proxy[1894]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:31:30Z cg-sensor-01 rdp-proxy[1895]: Failed password for admin from 192.0.2.88 port 3389
+2026-12-18T14:31:35Z cg-sensor-01 rdp-proxy[1896]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:31:42Z cg-sensor-01 web-auth[1897]: Session opened for user bob from 10.10.3.22 port 443
+2026-12-18T14:31:42Z cg-sensor-01 rdp-proxy[1898]: Failed password for deploy from 192.0.2.88 port 3389
+2026-12-18T14:31:45Z cg-sensor-01 rdp-proxy[1899]: Failed password for alice from 192.0.2.88 port 3389
+2026-12-18T14:32:14Z cg-sensor-01 sshd[1900]: Session closed for user zara from 10.10.2.21
+2026-12-18T14:32:21Z cg-sensor-01 sshd[1901]: Accepted password for bob from 10.10.1.31 port 22
+2026-12-18T14:33:04Z cg-sensor-01 vpn-gw[1902]: Session opened for user iqra from 10.10.2.25 port 1194
+2026-12-18T14:33:19Z cg-sensor-01 web-auth[1903]: Accepted password for fatima from 10.10.1.18 port 443
+2026-12-18T14:35:59Z cg-sensor-01 vpn-gw[1904]: Accepted password for fatima from 10.10.2.30 port 1194
+2026-12-18T14:36:22Z cg-sensor-01 sshd[1905]: Accepted password for omar from 10.10.2.39 port 22
+2026-12-18T14:41:46Z cg-sensor-01 sshd[1906]: Accepted password for omar from 10.10.1.26 port 22
+2026-12-18T14:42:34Z cg-sensor-01 ftp-auth[1907]: Accepted password for ethan from 10.10.2.17 port 21
+2026-12-18T14:42:38Z cg-sensor-01 web-auth[1908]: Accepted password for zara from 10.10.1.38 port 443
+2026-12-18T14:42:43Z cg-sensor-01 web-auth[1909]: Accepted password for ethan from 10.10.2.24 port 443
+2026-12-18T14:43:22Z cg-sensor-01 sshd[1910]: Accepted password for fatima from 10.10.3.19 port 22
+2026-12-18T14:43:32Z cg-sensor-01 web-auth[1911]: Accepted password for zara from 10.10.3.12 port 443
+2026-12-18T14:45:01Z cg-sensor-01 web-auth[1912]: Accepted password for bob from 10.10.3.16 port 443
+2026-12-18T14:45:10Z cg-sensor-01 ftp-auth[1913]: Accepted password for omar from 10.10.3.22 port 21
+2026-12-18T14:45:42Z cg-sensor-01 vpn-gw[1914]: Accepted password for diana from 10.10.2.28 port 1194
+2026-12-18T14:47:11Z cg-sensor-01 vpn-gw[1915]: Accepted password for ethan from 10.10.3.28 port 1194
+2026-12-18T14:47:28Z cg-sensor-01 web-auth[1916]: Accepted password for omar from 10.10.2.32 port 443
+2026-12-18T14:47:35Z cg-sensor-01 ftp-auth[1917]: Accepted password for hassan from 10.10.1.33 port 21
+2026-12-18T14:47:37Z cg-sensor-01 web-auth[1918]: Accepted password for fatima from 10.10.1.29 port 443
+2026-12-18T14:51:26Z cg-sensor-01 sshd[1919]: Accepted password for hassan from 10.10.1.30 port 22
+2026-12-18T14:52:25Z cg-sensor-01 sshd[1920]: Accepted password for diana from 10.10.3.27 port 22
+2026-12-18T14:56:19Z cg-sensor-01 sshd[1921]: Session closed for user ethan from 10.10.3.21
+2026-12-18T14:56:25Z cg-sensor-01 web-auth[1922]: Session closed for user diana from 10.10.1.25
+2026-12-18T14:57:13Z cg-sensor-01 vpn-gw[1923]: Session closed for user zara from 10.10.1.10
+2026-12-18T14:57:41Z cg-sensor-01 web-auth[1924]: Accepted password for hassan from 10.10.3.18 port 443
+2026-12-18T14:57:43Z cg-sensor-01 web-auth[1925]: Accepted password for hassan from 10.10.1.36 port 443
+2026-12-18T14:58:31Z cg-sensor-01 sshd[1926]: Accepted password for diana from 10.10.2.16 port 22
+2026-12-18T14:58:36Z cg-sensor-01 web-auth[1927]: Accepted password for diana from 10.10.2.13 port 443
+2026-12-18T14:59:26Z cg-sensor-01 vpn-gw[1928]: Accepted password for bob from 10.10.2.21 port 1194
+2026-12-18T15:00:02Z cg-sensor-01 ftp-auth[1929]: Accepted password for ethan from 10.10.2.32 port 21
+2026-12-18T15:01:34Z cg-sensor-01 sshd[1930]: Accepted password for zara from 10.10.1.36 port 22
+2026-12-18T15:02:47Z cg-sensor-01 web-auth[1931]: Accepted password for charlie from 10.10.1.25 port 443
+2026-12-18T15:02:58Z cg-sensor-01 web-auth[1932]: Accepted password for ethan from 10.10.1.30 port 443
+2026-12-18T15:03:38Z cg-sensor-01 web-auth[1933]: Accepted password for fatima from 10.10.1.15 port 443
+2026-12-18T15:04:10Z cg-sensor-01 rdp-proxy[1934]: Session closed for user charlie from 10.10.1.37
+2026-12-18T15:05:36Z cg-sensor-01 vpn-gw[1935]: Accepted password for ethan from 10.10.2.22 port 1194
+2026-12-18T15:05:39Z cg-sensor-01 web-auth[1936]: Accepted password for ethan from 10.10.3.38 port 443
+2026-12-18T15:06:52Z cg-sensor-01 vpn-gw[1937]: Accepted password for iqra from 10.10.3.25 port 1194
+2026-12-18T15:07:45Z cg-sensor-01 web-auth[1938]: Session closed for user hassan from 10.10.1.18
+2026-12-18T15:07:46Z cg-sensor-01 ftp-auth[1939]: Accepted password for bob from 10.10.3.24 port 21
+2026-12-18T15:08:13Z cg-sensor-01 vpn-gw[1940]: Accepted password for zara from 10.10.3.10 port 1194
+2026-12-18T15:09:00Z cg-sensor-01 sshd[1941]: Accepted password for iqra from 10.10.1.39 port 22
+2026-12-18T15:09:56Z cg-sensor-01 sshd[1942]: Session opened for user diana from 10.10.3.38 port 22
+2026-12-18T15:10:31Z cg-sensor-01 sshd[1943]: Accepted password for bob from 10.10.1.12 port 22
+2026-12-18T15:12:15Z cg-sensor-01 sshd[1944]: Accepted password for alice from 10.10.1.33 port 22
+2026-12-18T15:14:26Z cg-sensor-01 sshd[1945]: Accepted password for bob from 10.10.2.34 port 22
+2026-12-18T15:15:25Z cg-sensor-01 web-auth[1946]: Accepted password for alice from 10.10.2.19 port 443
+2026-12-18T15:17:01Z cg-sensor-01 vpn-gw[1947]: Accepted password for bob from 10.10.3.21 port 1194
+2026-12-18T15:17:18Z cg-sensor-01 web-auth[1948]: Accepted password for fatima from 10.10.1.27 port 443
+2026-12-18T15:17:57Z cg-sensor-01 web-auth[1949]: Session closed for user charlie from 10.10.2.38
+2026-12-18T15:18:02Z cg-sensor-01 vpn-gw[1950]: Accepted password for bob from 10.10.3.37 port 1194
+2026-12-18T15:18:14Z cg-sensor-01 web-auth[1951]: Session closed for user ethan from 10.10.2.26
+2026-12-18T15:18:22Z cg-sensor-01 vpn-gw[1952]: Accepted password for iqra from 10.10.2.29 port 1194
+2026-12-18T15:19:00Z cg-sensor-01 sshd[1953]: Accepted password for iqra from 10.10.3.21 port 22
+2026-12-18T15:19:57Z cg-sensor-01 ftp-auth[1954]: Accepted password for fatima from 10.10.1.12 port 21
+2026-12-18T15:22:59Z cg-sensor-01 sshd[1955]: Accepted password for zara from 10.10.3.28 port 22
+2026-12-18T15:23:45Z cg-sensor-01 vpn-gw[1956]: Accepted password for ethan from 10.10.3.16 port 1194
+2026-12-18T15:24:11Z cg-sensor-01 web-auth[1957]: Accepted password for alice from 10.10.2.29 port 443
+2026-12-18T15:26:34Z cg-sensor-01 vpn-gw[1958]: Session opened for user alice from 10.10.1.19 port 1194
+2026-12-18T15:26:39Z cg-sensor-01 sshd[1959]: Accepted password for hassan from 10.10.1.30 port 22
+2026-12-18T15:26:46Z cg-sensor-01 vpn-gw[1960]: Accepted password for hassan from 10.10.2.18 port 1194
+2026-12-18T15:26:54Z cg-sensor-01 vpn-gw[1961]: Accepted password for zara from 10.10.2.14 port 1194
+2026-12-18T15:27:52Z cg-sensor-01 web-auth[1962]: Accepted password for ethan from 10.10.2.32 port 443
+2026-12-18T15:30:30Z cg-sensor-01 sshd[1963]: Accepted password for alice from 10.10.3.27 port 22
+2026-12-18T15:30:43Z cg-sensor-01 web-auth[1964]: Session closed for user hassan from 10.10.3.38
+2026-12-18T15:30:48Z cg-sensor-01 vpn-gw[1965]: Accepted password for fatima from 10.10.3.27 port 1194
+2026-12-18T15:32:58Z cg-sensor-01 sshd[1966]: Accepted password for iqra from 10.10.2.22 port 22
+2026-12-18T15:34:02Z cg-sensor-01 sshd[1967]: Session opened for user ethan from 10.10.3.11 port 22
+2026-12-18T15:34:20Z cg-sensor-01 sshd[1968]: Session opened for user ethan from 10.10.1.19 port 22
+2026-12-18T15:35:15Z cg-sensor-01 vpn-gw[1969]: Accepted password for hassan from 10.10.3.23 port 1194
+2026-12-18T15:35:27Z cg-sensor-01 rdp-proxy[1970]: Session closed for user alice from 10.10.3.16
+2026-12-18T15:36:02Z cg-sensor-01 web-auth[1971]: Accepted password for zara from 10.10.3.16 port 443
+2026-12-18T15:36:25Z cg-sensor-01 sshd[1972]: Accepted password for charlie from 10.10.1.29 port 22
+2026-12-18T15:37:30Z cg-sensor-01 sshd[1973]: Accepted password for iqra from 10.10.1.16 port 22
+2026-12-18T15:37:58Z cg-sensor-01 web-auth[1974]: Session opened for user charlie from 10.10.3.34 port 443
+2026-12-18T15:38:31Z cg-sensor-01 web-auth[1975]: Accepted password for zara from 10.10.3.30 port 443
+2026-12-18T15:39:26Z cg-sensor-01 web-auth[1976]: Accepted password for bob from 10.10.1.13 port 443
+2026-12-18T15:39:42Z cg-sensor-01 web-auth[1977]: Accepted password for omar from 10.10.2.33 port 443
+2026-12-18T15:39:54Z cg-sensor-01 sshd[1978]: Accepted password for omar from 10.10.3.29 port 22
+2026-12-18T15:39:59Z cg-sensor-01 sshd[1979]: Accepted password for bob from 10.10.3.17 port 22
+2026-12-18T15:40:55Z cg-sensor-01 sshd[1980]: Accepted password for charlie from 10.10.1.21 port 22
+2026-12-18T15:40:55Z cg-sensor-01 sshd[1981]: Accepted password for charlie from 10.10.1.15 port 22
+2026-12-18T15:41:19Z cg-sensor-01 web-auth[1982]: Accepted password for zara from 10.10.1.34 port 443
+2026-12-18T15:42:57Z cg-sensor-01 sshd[1983]: Accepted password for bob from 10.10.1.10 port 22
+2026-12-18T15:43:02Z cg-sensor-01 web-auth[1984]: Accepted password for diana from 10.10.3.25 port 443
+2026-12-18T15:44:13Z cg-sensor-01 web-auth[1985]: Session closed for user omar from 10.10.3.38
+2026-12-18T15:44:21Z cg-sensor-01 vpn-gw[1986]: Accepted password for ethan from 10.10.2.21 port 1194
+2026-12-18T15:44:58Z cg-sensor-01 web-auth[1987]: Accepted password for charlie from 10.10.1.16 port 443
+2026-12-18T15:46:45Z cg-sensor-01 web-auth[1988]: Accepted password for hassan from 10.10.2.38 port 443
+2026-12-18T15:46:52Z cg-sensor-01 sshd[1989]: Accepted password for ethan from 10.10.2.25 port 22
+2026-12-18T15:47:15Z cg-sensor-01 vpn-gw[1990]: Accepted password for alice from 10.10.3.12 port 1194
+2026-12-18T15:47:20Z cg-sensor-01 sshd[1991]: Session opened for user zara from 10.10.1.22 port 22
+2026-12-18T15:47:39Z cg-sensor-01 sshd[1992]: Accepted password for bob from 10.10.3.11 port 22
+2026-12-18T15:47:48Z cg-sensor-01 sshd[1993]: Accepted password for charlie from 10.10.3.26 port 22
+2026-12-18T15:49:01Z cg-sensor-01 web-auth[1994]: Accepted password for bob from 10.10.2.20 port 443
+2026-12-18T15:49:05Z cg-sensor-01 sshd[1995]: Accepted password for zara from 10.10.3.31 port 22
+2026-12-18T15:49:18Z cg-sensor-01 rdp-proxy[1996]: Accepted password for omar from 10.10.3.35 port 3389
+2026-12-18T15:50:12Z cg-sensor-01 vpn-gw[1997]: Accepted password for diana from 10.10.3.22 port 1194
+2026-12-18T15:51:14Z cg-sensor-01 rdp-proxy[1998]: Accepted password for alice from 10.10.3.13 port 3389
+2026-12-18T15:52:04Z cg-sensor-01 sshd[1999]: Accepted password for iqra from 10.10.3.36 port 22
+2026-12-18T15:52:25Z cg-sensor-01 web-auth[2000]: Accepted password for charlie from 10.10.1.23 port 443
+2026-12-18T15:53:59Z cg-sensor-01 sshd[2001]: Accepted password for iqra from 10.10.3.29 port 22
+2026-12-18T15:54:33Z cg-sensor-01 vpn-gw[2002]: Session closed for user diana from 10.10.3.30
+2026-12-18T15:54:55Z cg-sensor-01 web-auth[2003]: Accepted password for zara from 10.10.1.13 port 443
+2026-12-18T15:55:13Z cg-sensor-01 vpn-gw[2004]: Accepted password for omar from 10.10.3.11 port 1194
+2026-12-18T15:56:07Z cg-sensor-01 vpn-gw[2005]: Accepted password for charlie from 10.10.1.35 port 1194
+2026-12-18T15:56:27Z cg-sensor-01 sshd[2006]: Accepted password for omar from 10.10.3.19 port 22
+2026-12-18T15:58:04Z cg-sensor-01 web-auth[2007]: Accepted password for omar from 10.10.1.19 port 443
+2026-12-18T15:58:32Z cg-sensor-01 vpn-gw[2008]: Session opened for user alice from 10.10.2.15 port 1194
+2026-12-18T15:58:53Z cg-sensor-01 web-auth[2009]: Accepted password for omar from 10.10.3.38 port 443
+2026-12-18T15:59:08Z cg-sensor-01 web-auth[2010]: Accepted password for ethan from 10.10.1.11 port 443
+2026-12-18T15:59:46Z cg-sensor-01 rdp-proxy[2011]: Accepted password for omar from 10.10.1.33 port 3389
+2026-12-18T15:59:54Z cg-sensor-01 web-auth[2012]: Accepted password for diana from 10.10.2.20 port 443
+2026-12-18T15:59:58Z cg-sensor-01 rdp-proxy[2013]: Accepted password for diana from 10.10.2.35 port 3389

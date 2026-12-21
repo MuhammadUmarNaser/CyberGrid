@@ -1,0 +1,24 @@
+# CYBERGRID Backend Dependencies — Phase 1
+# Core REST API
+Flask>=3.0.0,<4.0.0
+flask-cors>=4.0.0,<6.0.0
+Werkzeug>=3.0.0,<4.0.0
+
+# Data Parsing & Analysis
+pandas>=2.0.0,<3.0.0
+numpy>=1.24.0,<3.0.0
+
+# Testing
+pytest>=7.4.0,<9.0.0
+
+# Phase 2 Optional / Separate Installation:
+# mpi4py requires a system MPI runtime (e.g., Microsoft MPI on Windows).
+# Do not install here until Phase 2 MPI module setup:
+# mpi4py>=3.1.5
+
+# CyberGrid 2.0 — Hybrid Machine Learning
+scikit-learn>=1.4.0,<2.0.0
+joblib>=1.3.0,<2.0.0
+
+# Actual host CPU and memory monitoring
+psutil>=5.9.0,<7.0.0
