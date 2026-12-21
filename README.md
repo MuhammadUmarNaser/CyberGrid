@@ -1,4 +1,4 @@
-# CYBERGRID — Distributed Cybersecurity Log Analysis & Threat Detection System
+# CYBERGRID — Distributed Cybersecurity Log Analysis & Threat Detection System yomolopo
 
 **Course:** Parallel and Distributed Computing Lab (COMP-460L)  
 **Current Status:** Phase 3 + CyberGrid 2.0 Hybrid ML Extension — University Demonstration Release
